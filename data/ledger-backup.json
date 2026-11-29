@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-11-29T09:51:57.863Z",
+    "exportedAt": "2026-11-29T09:52:17.391Z",
     "version": 1,
-    "coh": 78000,
-    "entries": 20395,
-    "auditEvents": 10222,
+    "coh": 79000,
+    "entries": 20396,
+    "auditEvents": 10224,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-11-29T09:51:50.257Z",
-        "lastBackupSha": "5d8772110ec9607960e6f10f8380bbdc6afe2cce"
+        "lastBackupAt": "2026-11-29T09:52:10.460Z",
+        "lastBackupSha": "2f7e08034842d6db626649ed14f097ce49c45d07"
       },
       "towelTracker": {
         "enabled": true,
@@ -516440,6 +516440,37 @@
         "reversesId": null,
         "prevHash": "3b3d7cb899e27874925dc138f26cfc272d3f3e53cc5d5cc13f799fe02254fe1c",
         "hash": "69419503fb1b1ae2adfe9bffa404f2c471bb22e3e32592a3a9dd1d76f1c1827c"
+      },
+      {
+        "seq": 20396,
+        "id": "txn_mx1nu1i8_n_ec4u9s",
+        "ts": "2026-11-29T09:52:06.176Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "JESSICA",
+        "room": "403",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-11-29",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "471",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "69419503fb1b1ae2adfe9bffa404f2c471bb22e3e32592a3a9dd1d76f1c1827c",
+        "hash": "09d1e777a6b6c7ee6cd969d80edd33410a381904ff9201c393e4c457caf0df86"
       }
     ],
     "audit": [
@@ -690266,6 +690297,41 @@
         },
         "prevHash": "354e3f0dc4a49470273f1cde8f4b802b742a28628c646453d4a26d03c7d9ede3",
         "hash": "e8b44364d60a7304374363dc06e35c05f834fae97eb83f8416573e5896ec8eb4"
+      },
+      {
+        "seq": 10223,
+        "id": "aud_mx1nu1i8_o_j47zmq",
+        "ts": "2026-11-29T09:52:06.176Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱1,000.00 · Towel ×1 · JESSICA",
+        "details": {
+          "ref": 20396,
+          "id": "txn_mx1nu1i8_n_ec4u9s",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "JESSICA",
+          "room": "403"
+        },
+        "prevHash": "e8b44364d60a7304374363dc06e35c05f834fae97eb83f8416573e5896ec8eb4",
+        "hash": "89c079558e05875edf0053ff54a589ae889cf29b4b2fc84c900b83c7739b7eb0"
+      },
+      {
+        "seq": 10224,
+        "id": "aud_mx1nu4wm_p_0gwcia",
+        "ts": "2026-11-29T09:52:10.582Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 78000,
+          "entries": 20396
+        },
+        "prevHash": "89c079558e05875edf0053ff54a589ae889cf29b4b2fc84c900b83c7739b7eb0",
+        "hash": "fa2d8728f1c9604dcbbd4db50f7af5ffacbbd7c142b41d4dcc9d674dce47cf05"
       }
     ],
     "towels": [
