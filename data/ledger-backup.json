@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-11-29T11:07:04.296Z",
+    "exportedAt": "2026-11-29T11:57:25.153Z",
     "version": 1,
     "coh": 80000,
     "entries": 20400,
-    "auditEvents": 10232,
+    "auditEvents": 10234,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 239,
+    "travelistaEntries": 240,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-11-29T10:23:12.714Z",
-        "lastBackupSha": "6dfec15cf8a4d53fa58fedc3486aa8d642a30a88"
+        "lastBackupAt": "2026-11-29T11:07:16.167Z",
+        "lastBackupSha": "9a7a07766fd6cfef04a8c5aff78771b8ffba4771"
       },
       "towelTracker": {
         "enabled": true,
@@ -690594,6 +690594,43 @@
         },
         "prevHash": "d2b71b2171225176f55d490450c2d2eb66fe6c9def678ff57ed19b05a163745b",
         "hash": "59ef8117fe14fe72d412c0b7709964bcc20a9a16ed41c600bf3cf3570860c591"
+      },
+      {
+        "seq": 10233,
+        "id": "aud_mx1qipk6_12_b41x2q",
+        "ts": "2026-11-29T11:07:16.326Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 80000,
+          "entries": 20400
+        },
+        "prevHash": "59ef8117fe14fe72d412c0b7709964bcc20a9a16ed41c600bf3cf3570860c591",
+        "hash": "c66cfe2603ef248f88cfbe2fd73d80796f2e4cb231b4d56da7fdb73838e2b1e9"
+      },
+      {
+        "seq": 10234,
+        "id": "aud_mx1sb21f_14_10jh68",
+        "ts": "2026-11-29T11:57:18.483Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "tv.booking.create",
+        "what": "Travelista booking #240 · SIMARA MOTA · PPS SHARING VAN ×4 pax · ₱3,000 (commission ₱400)",
+        "details": {
+          "ref": 240,
+          "id": "tv_mx1sb21e_13_suzy7e",
+          "guest": "SIMARA MOTA",
+          "destination": "PPS SHARING VAN",
+          "pax": 4,
+          "total": 3000,
+          "commission": 400,
+          "bookedBy": "GINO"
+        },
+        "prevHash": "c66cfe2603ef248f88cfbe2fd73d80796f2e4cb231b4d56da7fdb73838e2b1e9",
+        "hash": "bfd8755b3da73aaedc8509014026c86cc8154d0e3bee068931915451c2359bf0"
       }
     ],
     "towels": [
@@ -708631,6 +708668,42 @@
           "reversesKind": null,
           "prevHash": "7aca989e44b462f06b27d8e564c402c33e2c5830e8ec8c4e63b8c27d5d5a49f8",
           "hash": "32f87583f8b4a1ce9eba32a298416936285612dc78b03469ed3a1b1cb0f5eda5"
+        },
+        {
+          "seq": 240,
+          "id": "tv_mx1sb21e_13_suzy7e",
+          "ts": "2026-11-29T11:57:18.482Z",
+          "kind": "booking",
+          "direction": 1,
+          "amount": 3000,
+          "departureDate": "2026-11-29",
+          "guest": "SIMARA MOTA",
+          "destination": "PPS SHARING VAN",
+          "destinationId": "dest_msrh2ktf_d_xyn4hg",
+          "pax": 4,
+          "fare": 750,
+          "fareBasis": "per_pax",
+          "total": 3000,
+          "travelistaShare": 2600,
+          "commission": 400,
+          "bookedBy": "GINO",
+          "remarks": "",
+          "payoutType": "",
+          "payee": "",
+          "method": "",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-11-B",
+          "staff": "GINO",
+          "staffRole": "staff",
+          "businessDate": "2026-11-29",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "32f87583f8b4a1ce9eba32a298416936285612dc78b03469ed3a1b1cb0f5eda5",
+          "hash": "d16ccd0ede472908e71809f90b8933e0c83348da379744bcc72c1216b2410abf"
         }
       ]
     }
