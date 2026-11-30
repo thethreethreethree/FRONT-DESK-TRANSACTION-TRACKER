@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-11-30T03:04:06.732Z",
+    "exportedAt": "2026-11-30T03:15:29.923Z",
     "version": 1,
-    "coh": 66000,
-    "entries": 20411,
-    "auditEvents": 10254,
+    "coh": 65000,
+    "entries": 20412,
+    "auditEvents": 10256,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-11-30T02:16:39.783Z",
-        "lastBackupSha": "e5816afaa63a03ccfbc14fc73a630c414921f077"
+        "lastBackupAt": "2026-11-30T03:04:22.351Z",
+        "lastBackupSha": "94ffbfe6f16b6acb7ee42c0e6905fbf733799d24"
       },
       "towelTracker": {
         "enabled": true,
@@ -516936,6 +516936,37 @@
         "reversesId": null,
         "prevHash": "7e3d28506c36ce4ab6e2203b97399c6a96ac72e839920efeb6ad86cc6600ce19",
         "hash": "98324522b7385fb71d2970e6a49aab327c909cda2cd28bc6cfac8811a4a8de84"
+      },
+      {
+        "seq": 20412,
+        "id": "txn_mx2p3pg3_p_j0kq39",
+        "ts": "2026-11-30T03:15:22.899Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "EMMA NYMARK",
+        "room": "302",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-11-30",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "116",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20334,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "98324522b7385fb71d2970e6a49aab327c909cda2cd28bc6cfac8811a4a8de84",
+        "hash": "ec5bab90a696ecf33d8fcd0eda0da87c166b63d46bc4cf675e31046a52e21605"
       }
     ],
     "audit": [
@@ -691313,6 +691344,41 @@
         },
         "prevHash": "e91846441ce6898048d56f99a3663b2361bd68e64679f39afbdbad5b6b2f2027",
         "hash": "a4c8e21a97eebddf54ce81ace1bb185485c4760351e23ac2657e7e785c3e613f"
+      },
+      {
+        "seq": 10255,
+        "id": "aud_mx2opjvv_o_usvbez",
+        "ts": "2026-11-30T03:04:22.507Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 66000,
+          "entries": 20411
+        },
+        "prevHash": "a4c8e21a97eebddf54ce81ace1bb185485c4760351e23ac2657e7e785c3e613f",
+        "hash": "a6a397b667634c647ea5bea11da60a378fa27e9cafc5809108a4454de280a2bc"
+      },
+      {
+        "seq": 10256,
+        "id": "aud_mx2p3pg4_q_x9u63a",
+        "ts": "2026-11-30T03:15:22.900Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · EMMA NYMARK",
+        "details": {
+          "ref": 20412,
+          "id": "txn_mx2p3pg3_p_j0kq39",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "EMMA NYMARK",
+          "room": "302"
+        },
+        "prevHash": "a6a397b667634c647ea5bea11da60a378fa27e9cafc5809108a4454de280a2bc",
+        "hash": "7acc4f21607bdd2edf8dd568a244277e286057c8e6ad4fad3e3926759b0e5de7"
       }
     ],
     "towels": [
