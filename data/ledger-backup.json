@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-03T09:52:15.906Z",
+    "exportedAt": "2026-12-03T10:01:23.546Z",
     "version": 1,
     "coh": 82000,
     "entries": 20521,
-    "auditEvents": 10511,
+    "auditEvents": 10513,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 251,
+    "travelistaEntries": 252,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-03T09:52:09.197Z",
-        "lastBackupSha": "eb193b539d5ca572a2e9c003bff91e6703aec5b3"
+        "lastBackupAt": "2026-12-03T09:52:28.465Z",
+        "lastBackupSha": "cb28d3613735aa9fea69a17e4807526fa852ef87"
       },
       "towelTracker": {
         "enabled": true,
@@ -699139,6 +699139,43 @@
         },
         "prevHash": "5e29658716170ffa6eda9aa08a40bf9444148a198251cda04f308b7090654ac9",
         "hash": "4dda56e80824dbae999acf149cc9f36ac0378e940d03b017de463931c10155b0"
+      },
+      {
+        "seq": 10512,
+        "id": "aud_mx7dlxde_x_5nmh7a",
+        "ts": "2026-12-03T09:52:28.466Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 82000,
+          "entries": 20521
+        },
+        "prevHash": "4dda56e80824dbae999acf149cc9f36ac0378e940d03b017de463931c10155b0",
+        "hash": "791655b35f0216bc8c1de5e08c522bc4ed42e04284f497ba700b1a679ed113b8"
+      },
+      {
+        "seq": 10513,
+        "id": "aud_mx7dx92q_z_krrfg8",
+        "ts": "2026-12-03T10:01:16.850Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "tv.booking.create",
+        "what": "Travelista booking #252 · BRUNO CONSTANTINO · PPS SHARING VAN ×1 pax · ₱750 (commission ₱100)",
+        "details": {
+          "ref": 252,
+          "id": "tv_mx7dx92q_y_hvai4d",
+          "guest": "BRUNO CONSTANTINO",
+          "destination": "PPS SHARING VAN",
+          "pax": 1,
+          "total": 750,
+          "commission": 100,
+          "bookedBy": "KC"
+        },
+        "prevHash": "791655b35f0216bc8c1de5e08c522bc4ed42e04284f497ba700b1a679ed113b8",
+        "hash": "a5a73e08c4fef7bcd2de33ac230f96578581295df515a408b9650ba88c523d07"
       }
     ],
     "towels": [
@@ -717608,6 +717645,42 @@
           "reversesKind": null,
           "prevHash": "559f3e72418516b972a7461c59fc7dcb8b97cef82fe73f00316acd3ca90ccef1",
           "hash": "daf1f1b93613aca613ffa2bbad26bf2c04c1dcb334e9381eb5ef2b26ee48885a"
+        },
+        {
+          "seq": 252,
+          "id": "tv_mx7dx92q_y_hvai4d",
+          "ts": "2026-12-03T10:01:16.850Z",
+          "kind": "booking",
+          "direction": 1,
+          "amount": 750,
+          "departureDate": "2026-12-05",
+          "guest": "BRUNO CONSTANTINO",
+          "destination": "PPS SHARING VAN",
+          "destinationId": "dest_msrh2ktf_d_xyn4hg",
+          "pax": 1,
+          "fare": 750,
+          "fareBasis": "per_pax",
+          "total": 750,
+          "travelistaShare": 650,
+          "commission": 100,
+          "bookedBy": "KC",
+          "remarks": "",
+          "payoutType": "",
+          "payee": "",
+          "method": "",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-A",
+          "staff": "Kianne",
+          "staffRole": "staff",
+          "businessDate": "2026-12-03",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "daf1f1b93613aca613ffa2bbad26bf2c04c1dcb334e9381eb5ef2b26ee48885a",
+          "hash": "c73d909959746f9311375572f77203bb5716f552cb32bcc1752cf0345a36176a"
         }
       ]
     }
