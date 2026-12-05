@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-05T12:31:00.039Z",
+    "exportedAt": "2026-12-05T12:31:56.700Z",
     "version": 1,
-    "coh": 68200,
-    "entries": 20590,
-    "auditEvents": 10658,
+    "coh": 73200,
+    "entries": 20592,
+    "auditEvents": 10661,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-05T12:30:16.604Z",
-        "lastBackupSha": "5eb449c7fbb97505e0091a2043ab769999e9e45c"
+        "lastBackupAt": "2026-12-05T12:31:50.569Z",
+        "lastBackupSha": "3edd8b4052667c970b17e101ef33232ab79156a4"
       },
       "towelTracker": {
         "enabled": true,
@@ -522485,6 +522485,68 @@
         "reversesId": null,
         "prevHash": "55680f98ed9e29d43330930f5d641a89804ce1f9ee864b5b30ab8ff3136eff12",
         "hash": "07376cc991d669471d6be1cdf482a6f943bdb16e08ef4905c6ff049f12692192"
+      },
+      {
+        "seq": 20591,
+        "id": "txn_mxae5t8m_q_28nlsi",
+        "ts": "2026-12-05T12:31:14.758Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 4,
+        "unitAmount": 1000,
+        "amount": 4000,
+        "direction": 1,
+        "guest": "DAYNA",
+        "room": "303",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-05",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "22 191 427 454",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "07376cc991d669471d6be1cdf482a6f943bdb16e08ef4905c6ff049f12692192",
+        "hash": "92cd8a9082e36069412cf3cfc06c3a68a46c4971172dddda6e5ac1991d362041"
+      },
+      {
+        "seq": 20592,
+        "id": "txn_mxae68da_s_4ljhlo",
+        "ts": "2026-12-05T12:31:34.366Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "SHRI",
+        "room": "308",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-05",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "210",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "92cd8a9082e36069412cf3cfc06c3a68a46c4971172dddda6e5ac1991d362041",
+        "hash": "727c49511d1fa01383001b82b18e5b972a17f9191b1ceb3de96207fe2b3b9883"
       }
     ],
     "audit": [
@@ -703816,6 +703878,60 @@
         },
         "prevHash": "cb7d9b35e96ea407932f5d32ba40bacab38e5d914e3b86eab10c7f17adbc03f0",
         "hash": "63e76f80c8c08fed700027bd0333a3bface70117323614c489fc604c6cb8a60c"
+      },
+      {
+        "seq": 10659,
+        "id": "aud_mxae5t8m_r_ppo1lc",
+        "ts": "2026-12-05T12:31:14.758Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱4,000.00 · Towel ×4 · DAYNA",
+        "details": {
+          "ref": 20591,
+          "id": "txn_mxae5t8m_q_28nlsi",
+          "amount": 4000,
+          "item": "Towel",
+          "guest": "DAYNA",
+          "room": "303"
+        },
+        "prevHash": "63e76f80c8c08fed700027bd0333a3bface70117323614c489fc604c6cb8a60c",
+        "hash": "8445770b9425609e7f00fc5a00ce60fa790039664b1753e1ed59a7d679ed80a5"
+      },
+      {
+        "seq": 10660,
+        "id": "aud_mxae68da_t_2uuptm",
+        "ts": "2026-12-05T12:31:34.366Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱1,000.00 · Towel ×1 · SHRI",
+        "details": {
+          "ref": 20592,
+          "id": "txn_mxae68da_s_4ljhlo",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "SHRI",
+          "room": "308"
+        },
+        "prevHash": "8445770b9425609e7f00fc5a00ce60fa790039664b1753e1ed59a7d679ed80a5",
+        "hash": "603c87cf19df863566d1ebff83f9276404c5dd8b9182da6f14bf74f1d51d3e50"
+      },
+      {
+        "seq": 10661,
+        "id": "aud_mxae6kvd_u_2y2fdr",
+        "ts": "2026-12-05T12:31:50.569Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 68200,
+          "entries": 20592
+        },
+        "prevHash": "603c87cf19df863566d1ebff83f9276404c5dd8b9182da6f14bf74f1d51d3e50",
+        "hash": "ba7cd203f108e5847f819655316edb764db48a99867cfcb4e47f1e50e9408b81"
       }
     ],
     "towels": [
