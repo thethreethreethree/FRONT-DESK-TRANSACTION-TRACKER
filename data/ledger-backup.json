@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Marie",
-    "exportedAt": "2026-12-10T04:48:49.735Z",
+    "exportedAt": "2026-12-10T04:49:18.666Z",
     "version": 1,
-    "coh": 67200,
-    "entries": 20787,
-    "auditEvents": 11114,
+    "coh": 65200,
+    "entries": 20788,
+    "auditEvents": 11116,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-10T04:48:39.842Z",
-        "lastBackupSha": "cb8018123cb1f273bcc2644775f94a032ea7c1ef"
+        "lastBackupAt": "2026-12-10T04:49:11.939Z",
+        "lastBackupSha": "6fa472cbc4efb23c9e83ea36b68bfa08d202a06b"
       },
       "towelTracker": {
         "enabled": true,
@@ -528592,6 +528592,37 @@
         "reversesId": null,
         "prevHash": "e5d5e7277e79fc25b970e5d99afdf11e2194a6d54f1c74d94fde1dfc7e4bd7a7",
         "hash": "345e0aff47b3b6ed5d98262689b8737303683e9ebdc1e5391eafa1347e791e14"
+      },
+      {
+        "seq": 20788,
+        "id": "txn_mxh2umd4_t_jhu2az",
+        "ts": "2026-12-10T04:49:00.088Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 2000,
+        "amount": 2000,
+        "direction": -1,
+        "guest": "AUKJE",
+        "room": "306",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-10",
+        "staff": "Marie",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "257 445",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20706,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "345e0aff47b3b6ed5d98262689b8737303683e9ebdc1e5391eafa1347e791e14",
+        "hash": "2d3cc5d396c5140b41b4ba591005e6340118b68247159c2bdc1c1c80f3cc41a2"
       }
     ],
     "audit": [
@@ -717776,6 +717807,41 @@
         },
         "prevHash": "5073087f42e6a719e9a09e6929f305ba7d0eaf407d1125e84386967faa45c8f4",
         "hash": "bf893ef826ec79f0c565c3010806830662771cba93ccec516b9f7f0be0ad8428"
+      },
+      {
+        "seq": 11115,
+        "id": "aud_mxh2umd4_u_wopnfw",
+        "ts": "2026-12-10T04:49:00.088Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱2,000.00 · Towel ×1 · AUKJE",
+        "details": {
+          "ref": 20788,
+          "id": "txn_mxh2umd4_t_jhu2az",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "AUKJE",
+          "room": "306"
+        },
+        "prevHash": "bf893ef826ec79f0c565c3010806830662771cba93ccec516b9f7f0be0ad8428",
+        "hash": "439ec7a468d243eaab626c86a20fc4f714bebbd8dbcd129ce6539cc71d0ef239"
+      },
+      {
+        "seq": 11116,
+        "id": "aud_mxh2uvib_v_fhrvnh",
+        "ts": "2026-12-10T04:49:11.939Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 67200,
+          "entries": 20788
+        },
+        "prevHash": "439ec7a468d243eaab626c86a20fc4f714bebbd8dbcd129ce6539cc71d0ef239",
+        "hash": "dae0758c37af74017607fbaf97c3aa5aaf3a021c5dfa2b885f43191ac0bf081a"
       }
     ],
     "towels": [
