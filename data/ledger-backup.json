@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Marie",
-    "exportedAt": "2026-12-10T04:36:17.822Z",
+    "exportedAt": "2026-12-10T04:36:41.744Z",
     "version": 1,
     "coh": 76200,
     "entries": 20783,
-    "auditEvents": 11103,
+    "auditEvents": 11105,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 272,
+    "travelistaEntries": 273,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-10T02:28:10.395Z",
-        "lastBackupSha": "4c7cd874a7bfe103bbc7674001858173d62ef77a"
+        "lastBackupAt": "2026-12-10T04:36:35.094Z",
+        "lastBackupSha": "f89df15ea65d7ca7cf45d6af9881c60d3df11419"
       },
       "towelTracker": {
         "enabled": true,
@@ -717454,6 +717454,43 @@
         },
         "prevHash": "71b1ea9494b63f3f71c2c201e10ded53c12af35c2b6ba50049f6699802a71a95",
         "hash": "c93807de97229e857c8c0d781697d9c6a28cef57270537c54f5f089cd6fc57bd"
+      },
+      {
+        "seq": 11104,
+        "id": "aud_mxh2elfd_d_hwf5gs",
+        "ts": "2026-12-10T04:36:32.377Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "tv.booking.create",
+        "what": "Travelista booking #273 · Nick Imperyal · PPS SHARING VAN ×1 pax · ₱750 (commission ₱100)",
+        "details": {
+          "ref": 273,
+          "id": "tv_mxh2elfd_c_o6t55p",
+          "guest": "Nick Imperyal",
+          "destination": "PPS SHARING VAN",
+          "pax": 1,
+          "total": 750,
+          "commission": 100,
+          "bookedBy": "MARIE"
+        },
+        "prevHash": "c93807de97229e857c8c0d781697d9c6a28cef57270537c54f5f089cd6fc57bd",
+        "hash": "0a1842b6f3b767e8563930db8ec5a614f71a474e049a79d7fafb6181c5361276"
+      },
+      {
+        "seq": 11105,
+        "id": "aud_mxh2eniu_e_h425sc",
+        "ts": "2026-12-10T04:36:35.094Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 76200,
+          "entries": 20783
+        },
+        "prevHash": "0a1842b6f3b767e8563930db8ec5a614f71a474e049a79d7fafb6181c5361276",
+        "hash": "bb6a504162604bcbed96c89e482b5804c69006a6fad81523d6a15a7fdeb6e599"
       }
     ],
     "towels": [
@@ -736679,6 +736716,42 @@
           "reversesKind": null,
           "prevHash": "60900a32f249890f79e2c62785539c063bc7fb8e1e59b1ae535817b11a58e52c",
           "hash": "f613658c7f2e273e8ad5f6efc376f13a71f2d01fb7905ad1670de3550f91dcca"
+        },
+        {
+          "seq": 273,
+          "id": "tv_mxh2elfd_c_o6t55p",
+          "ts": "2026-12-10T04:36:32.377Z",
+          "kind": "booking",
+          "direction": 1,
+          "amount": 750,
+          "departureDate": "2026-12-10",
+          "guest": "Nick Imperyal",
+          "destination": "PPS SHARING VAN",
+          "destinationId": "dest_msrh2ktf_d_xyn4hg",
+          "pax": 1,
+          "fare": 750,
+          "fareBasis": "per_pax",
+          "total": 750,
+          "travelistaShare": 650,
+          "commission": 100,
+          "bookedBy": "MARIE",
+          "remarks": "",
+          "payoutType": "",
+          "payee": "",
+          "method": "",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-A",
+          "staff": "Marie",
+          "staffRole": "staff",
+          "businessDate": "2026-12-10",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "f613658c7f2e273e8ad5f6efc376f13a71f2d01fb7905ad1670de3550f91dcca",
+          "hash": "c6cd2db4ace2ecd9a6923cf4e312bb827dfcd0d084d13faed25e26bfbc4e85bf"
         }
       ]
     }
