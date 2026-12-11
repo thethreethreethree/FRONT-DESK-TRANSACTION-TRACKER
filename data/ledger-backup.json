@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Rebecca",
-    "exportedAt": "2026-12-11T20:57:01.759Z",
+    "exportedAt": "2026-12-11T20:58:09.441Z",
     "version": 1,
-    "coh": 96400,
-    "entries": 20859,
-    "auditEvents": 11250,
+    "coh": 96200,
+    "entries": 20860,
+    "auditEvents": 11252,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-11T13:19:20.991Z",
-        "lastBackupSha": "d1d58f8abd19b672e67c3f5ccaa82c0614fd90eb"
+        "lastBackupAt": "2026-12-11T20:57:17.139Z",
+        "lastBackupSha": "0005d7587cbadb711ee0222ae70adc2c201a9dc3"
       },
       "towelTracker": {
         "enabled": true,
@@ -530824,6 +530824,37 @@
         "reversesId": null,
         "prevHash": "9b8b70bf8fdbc19e1ce1c4ce909597cc737115112f9115d8cc4b99b87d32779c",
         "hash": "72821d185cf3359cd2e2d8f2c6535c6fccd888c45cb545fedf3f98c453aa9cbd"
+      },
+      {
+        "seq": 20860,
+        "id": "txn_mxjgwoq1_4_gwllum",
+        "ts": "2026-12-11T20:58:03.433Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc8_3_0avyxn",
+        "itemName": "Padlock",
+        "qty": 1,
+        "unitAmount": 200,
+        "amount": 200,
+        "direction": -1,
+        "guest": "DIANE",
+        "room": "202",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-12",
+        "staff": "Rebecca",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20794,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "72821d185cf3359cd2e2d8f2c6535c6fccd888c45cb545fedf3f98c453aa9cbd",
+        "hash": "bd33706ece350a63aab372a943065ea0f8b9ae512bf54bd6c686860279eaddc6"
       }
     ],
     "audit": [
@@ -722377,6 +722408,41 @@
         },
         "prevHash": "071631d7f93421d2a6f34d82fd13c5aaceac32e5aefc1e0ba8fc36fa02438bb2",
         "hash": "485b283db384434e1359aaef2167c935215edbd7f1940de33ec4a73245fb50b4"
+      },
+      {
+        "seq": 11251,
+        "id": "aud_mxjgvp03_3_jsdc6a",
+        "ts": "2026-12-11T20:57:17.139Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 96400,
+          "entries": 20859
+        },
+        "prevHash": "485b283db384434e1359aaef2167c935215edbd7f1940de33ec4a73245fb50b4",
+        "hash": "441d97fc01ca6527f247a1ac9c5fe2b342e4a9ed10fcdac1fb4f15c32b10b22a"
+      },
+      {
+        "seq": 11252,
+        "id": "aud_mxjgwoq2_5_g4xqp9",
+        "ts": "2026-12-11T20:58:03.434Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱200.00 · Padlock ×1 · DIANE",
+        "details": {
+          "ref": 20860,
+          "id": "txn_mxjgwoq1_4_gwllum",
+          "amount": 200,
+          "item": "Padlock",
+          "guest": "DIANE",
+          "room": "202"
+        },
+        "prevHash": "441d97fc01ca6527f247a1ac9c5fe2b342e4a9ed10fcdac1fb4f15c32b10b22a",
+        "hash": "9e9980b3a5f3b67142a202c928c1afc5d24fa17b131626c7247dfd5036047181"
       }
     ],
     "towels": [
