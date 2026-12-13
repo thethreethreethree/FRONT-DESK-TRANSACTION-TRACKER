@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "darren",
-    "exportedAt": "2026-12-13T05:32:46.163Z",
+    "exportedAt": "2026-12-13T05:33:41.803Z",
     "version": 1,
-    "coh": 71000,
-    "entries": 20923,
-    "auditEvents": 11404,
+    "coh": 72000,
+    "entries": 20924,
+    "auditEvents": 11406,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,7 +41,7 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-13T05:32:09.940Z",
+        "lastBackupAt": "2026-12-13T05:33:27.538Z",
         "lastBackupSha": "558448c2efc9fb9d11d91b3553e63e7c95b74d9e"
       },
       "towelTracker": {
@@ -532808,6 +532808,37 @@
         "reversesId": null,
         "prevHash": "202848bdfa249a393925561db8dc2c1824fc85c63d42a191dd7d71b7a35dc6b3",
         "hash": "e7c7c973ffa816b0a9b20c08bf4c31610b45655ae912bc4bb7bd169a7cc173d3"
+      },
+      {
+        "seq": 20924,
+        "id": "txn_mxleriyd_25_s2sc8f",
+        "ts": "2026-12-13T05:33:35.797Z",
+        "kind": "reversal",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "LEE",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-13",
+        "staff": "darren",
+        "staffRole": "manager",
+        "note": "VOID of #20923 (refund Towel LEE). Reason: double input of this person name and deposit.",
+        "towelNo": "139",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": "txn_mxleoarc_1z_5uq2we",
+        "prevHash": "e7c7c973ffa816b0a9b20c08bf4c31610b45655ae912bc4bb7bd169a7cc173d3",
+        "hash": "5c8e50477c41b5363b91c5e3bf2fbfce1656b685533a438e23dfdb12cd99ccd4"
       }
     ],
     "audit": [
@@ -727031,6 +727062,38 @@
         },
         "prevHash": "b0bb70206d60f2ae13ec33ebb6f29bf55ac9ab9f80e6cfe54fa88a5b5829d8cb",
         "hash": "b41a115ecacd96a02671af09aaf3567a695b334c1bd05b97233c220f79a69a1b"
+      },
+      {
+        "seq": 11405,
+        "id": "aud_mxlercky_24_n01gjv",
+        "ts": "2026-12-13T05:33:27.538Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 71000,
+          "entries": 20923
+        },
+        "prevHash": "b41a115ecacd96a02671af09aaf3567a695b334c1bd05b97233c220f79a69a1b",
+        "hash": "8de6bba9ee975f4f0c214b38b621632899bf37a2f7fba9dcda9cecabad857749"
+      },
+      {
+        "seq": 11406,
+        "id": "aud_mxleriyd_26_anl51w",
+        "ts": "2026-12-13T05:33:35.797Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "txn.void",
+        "what": "Voided #20923 (refund Towel · LEE · ₱1,000.00)",
+        "details": {
+          "ref": 20923,
+          "reversalSeq": 20924,
+          "reason": "double input of this person name and deposit."
+        },
+        "prevHash": "8de6bba9ee975f4f0c214b38b621632899bf37a2f7fba9dcda9cecabad857749",
+        "hash": "7870608bcc9913fe179d05e829f99e5cc140b4ba5d4f19d9e364a4a13e3f210a"
       }
     ],
     "towels": [
