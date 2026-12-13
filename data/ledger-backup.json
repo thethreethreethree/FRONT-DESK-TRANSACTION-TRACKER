@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "darren",
-    "exportedAt": "2026-12-13T05:23:52.688Z",
+    "writtenBy": "Marie",
+    "exportedAt": "2026-12-13T05:24:50.306Z",
     "version": 1,
-    "coh": 84000,
-    "entries": 20912,
-    "auditEvents": 11382,
+    "coh": 87000,
+    "entries": 20913,
+    "auditEvents": 11386,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-13T05:22:30.864Z",
-        "lastBackupSha": "76dbf6f2b4808c5120590e6c93c59ed0b2d3536b"
+        "lastBackupAt": "2026-12-13T05:24:04.170Z",
+        "lastBackupSha": "dc5ee5269bbf996efd6897af3ec78d5857af7bb0"
       },
       "towelTracker": {
         "enabled": true,
@@ -532467,6 +532467,37 @@
         "reversesId": null,
         "prevHash": "7c8d09a0630834c43843f8902e5f4b7251ff76ee66bf303cd1a83a1963152918",
         "hash": "5c54636a6e02d8fb2b841bc3d11c2f5bc527271f8346d3ecf6a00cbe9ceb9bed"
+      },
+      {
+        "seq": 20913,
+        "id": "txn_mxleflgt_18_jo19on",
+        "ts": "2026-12-13T05:24:19.181Z",
+        "kind": "reversal",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 3000,
+        "amount": 3000,
+        "direction": 1,
+        "guest": "louise",
+        "room": "309",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-13",
+        "staff": "darren",
+        "staffRole": "manager",
+        "note": "VOID of #20912 (refund Towel louise). Reason: mistake on refund, should be 4k not 3k.",
+        "towelNo": "75 150 209 278",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": "txn_mxlec6tm_12_kwnj91",
+        "prevHash": "5c54636a6e02d8fb2b841bc3d11c2f5bc527271f8346d3ecf6a00cbe9ceb9bed",
+        "hash": "10c218feded8750925f01738ddce7a282a892a4256179c31158e2a8312975792"
       }
     ],
     "audit": [
@@ -726320,6 +726351,64 @@
         },
         "prevHash": "619ae85cb579caf03e04a9ae0bdfeb4e8bed132532d455f690ae912db0e5ad25",
         "hash": "5fa83730c3d3c8b64a16a18ee8327537889edf9ab52f88d02048921e42a03092"
+      },
+      {
+        "seq": 11383,
+        "id": "aud_mxlef9vu_17_5qu276",
+        "ts": "2026-12-13T05:24:04.170Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 84000,
+          "entries": 20912
+        },
+        "prevHash": "5fa83730c3d3c8b64a16a18ee8327537889edf9ab52f88d02048921e42a03092",
+        "hash": "7e3dc52488a859032f2233bf02548c5e5884895eab236f89be89730d46062501"
+      },
+      {
+        "seq": 11384,
+        "id": "aud_mxleflgt_19_86wqlq",
+        "ts": "2026-12-13T05:24:19.181Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "txn.void",
+        "what": "Voided #20912 (refund Towel · louise · ₱3,000.00)",
+        "details": {
+          "ref": 20912,
+          "reversalSeq": 20913,
+          "reason": "mistake on refund, should be 4k not 3k."
+        },
+        "prevHash": "7e3dc52488a859032f2233bf02548c5e5884895eab236f89be89730d46062501",
+        "hash": "848b4bf27b4c0eb1005cb1ac931322d7b2b8f8b5e1a2154067837487845845d3"
+      },
+      {
+        "seq": 11385,
+        "id": "aud_mxlefopd_1a_buxfu4",
+        "ts": "2026-12-13T05:24:23.377Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "auth.logout",
+        "what": "darren signed out",
+        "details": {},
+        "prevHash": "848b4bf27b4c0eb1005cb1ac931322d7b2b8f8b5e1a2154067837487845845d3",
+        "hash": "efca52347fd6160b1eadfbfbb9a406fe0d46f175edd682eb8aa71fb2cfda76bb"
+      },
+      {
+        "seq": 11386,
+        "id": "aud_mxlefudt_1b_k7soic",
+        "ts": "2026-12-13T05:24:30.737Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "auth.login",
+        "what": "Marie signed in as staff",
+        "details": {
+          "role": "staff"
+        },
+        "prevHash": "efca52347fd6160b1eadfbfbb9a406fe0d46f175edd682eb8aa71fb2cfda76bb",
+        "hash": "3ea6e7487d559a567701c62934ba2df45fe351a1eadb091d66c8b27632ba445e"
       }
     ],
     "towels": [
