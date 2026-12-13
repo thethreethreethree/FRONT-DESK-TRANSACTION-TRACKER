@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "Marie",
-    "exportedAt": "2026-12-13T05:30:58.838Z",
+    "writtenBy": "darren",
+    "exportedAt": "2026-12-13T05:32:46.163Z",
     "version": 1,
-    "coh": 72000,
-    "entries": 20922,
-    "auditEvents": 11400,
+    "coh": 71000,
+    "entries": 20923,
+    "auditEvents": 11404,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-13T05:30:52.719Z",
-        "lastBackupSha": "2a33a79ddcc79c78d5e3cf2dbb1f34b58c7c7da2"
+        "lastBackupAt": "2026-12-13T05:32:09.940Z",
+        "lastBackupSha": "558448c2efc9fb9d11d91b3553e63e7c95b74d9e"
       },
       "towelTracker": {
         "enabled": true,
@@ -532777,6 +532777,37 @@
         "reversesId": null,
         "prevHash": "d73cc0eb5470e8ea7ab122166baf92bf8c6e29943ff7da54dc5d14e5c68c1307",
         "hash": "202848bdfa249a393925561db8dc2c1824fc85c63d42a191dd7d71b7a35dc6b3"
+      },
+      {
+        "seq": 20923,
+        "id": "txn_mxleoarc_1z_5uq2we",
+        "ts": "2026-12-13T05:31:05.208Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "LEE",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-13",
+        "staff": "Marie",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "139",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 16703,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "202848bdfa249a393925561db8dc2c1824fc85c63d42a191dd7d71b7a35dc6b3",
+        "hash": "e7c7c973ffa816b0a9b20c08bf4c31610b45655ae912bc4bb7bd169a7cc173d3"
       }
     ],
     "audit": [
@@ -726939,6 +726970,67 @@
         },
         "prevHash": "8e30a643c37cea31664b3a0f18351ff9ddce4907d71679be3ee0949aeb6d2753",
         "hash": "b29602488966c6cbf51d793b7df575b0a1c4f4b5d4dc78ac0582c6b4ce18929f"
+      },
+      {
+        "seq": 11401,
+        "id": "aud_mxleoard_20_y0yt4p",
+        "ts": "2026-12-13T05:31:05.209Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · LEE",
+        "details": {
+          "ref": 20923,
+          "id": "txn_mxleoarc_1z_5uq2we",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "LEE",
+          "room": "209"
+        },
+        "prevHash": "b29602488966c6cbf51d793b7df575b0a1c4f4b5d4dc78ac0582c6b4ce18929f",
+        "hash": "4b1012faea5c0f3976b365d2bbf583c4d4fe30c0c098dd32de6d559a5c8f9b6b"
+      },
+      {
+        "seq": 11402,
+        "id": "aud_mxlepopg_21_in8llm",
+        "ts": "2026-12-13T05:32:09.940Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 72000,
+          "entries": 20923
+        },
+        "prevHash": "4b1012faea5c0f3976b365d2bbf583c4d4fe30c0c098dd32de6d559a5c8f9b6b",
+        "hash": "b76a89c834c4579c253e7a0583d0b692bb18fac4deccdae0fc0699918d25c0ae"
+      },
+      {
+        "seq": 11403,
+        "id": "aud_mxleq60n_22_rm75a8",
+        "ts": "2026-12-13T05:32:32.375Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "auth.logout",
+        "what": "Marie signed out",
+        "details": {},
+        "prevHash": "b76a89c834c4579c253e7a0583d0b692bb18fac4deccdae0fc0699918d25c0ae",
+        "hash": "b0bb70206d60f2ae13ec33ebb6f29bf55ac9ab9f80e6cfe54fa88a5b5829d8cb"
+      },
+      {
+        "seq": 11404,
+        "id": "aud_mxleqb3r_23_lap0y2",
+        "ts": "2026-12-13T05:32:38.967Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "auth.login",
+        "what": "darren signed in as manager",
+        "details": {
+          "role": "manager"
+        },
+        "prevHash": "b0bb70206d60f2ae13ec33ebb6f29bf55ac9ab9f80e6cfe54fa88a5b5829d8cb",
+        "hash": "b41a115ecacd96a02671af09aaf3567a695b334c1bd05b97233c220f79a69a1b"
       }
     ],
     "towels": [
