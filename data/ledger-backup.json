@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-13T10:55:48.147Z",
+    "exportedAt": "2026-12-13T10:56:15.344Z",
     "version": 1,
-    "coh": 86000,
-    "entries": 20934,
-    "auditEvents": 11433,
+    "coh": 89000,
+    "entries": 20936,
+    "auditEvents": 11436,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-13T10:55:41.469Z",
-        "lastBackupSha": "76ee4461fee93bf8f1fed37eaf1a3209c42aac83"
+        "lastBackupAt": "2026-12-13T10:56:03.723Z",
+        "lastBackupSha": "8303d409f58ef7da2ce7382a7e98d6aa44361e4c"
       },
       "towelTracker": {
         "enabled": true,
@@ -533149,6 +533149,68 @@
         "reversesId": null,
         "prevHash": "fcf5aadb4166c2eaf949c74b8eb410bb06a13e34315ad8c5eea52a61593e3307",
         "hash": "4d4a7f53c96f41b361959dcd4546a0cb3d2b3f24047ef85d8d5a2a295185cf5d"
+      },
+      {
+        "seq": 20935,
+        "id": "txn_mxlq9yyu_p_q1ie2b",
+        "ts": "2026-12-13T10:55:52.134Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 2,
+        "unitAmount": 1000,
+        "amount": 2000,
+        "direction": 1,
+        "guest": "CALVIN",
+        "room": "409",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-13",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "424 461",
+        "towelNo": "",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "4d4a7f53c96f41b361959dcd4546a0cb3d2b3f24047ef85d8d5a2a295185cf5d",
+        "hash": "1c3748de99a2ad967ea907ac2125e67015d331c7df8c15e240345bfe04986a40"
+      },
+      {
+        "seq": 20936,
+        "id": "txn_mxlqabpp_s_q7wvib",
+        "ts": "2026-12-13T10:56:08.653Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "ANABEL",
+        "room": "208",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-13",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "92",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "1c3748de99a2ad967ea907ac2125e67015d331c7df8c15e240345bfe04986a40",
+        "hash": "0faac76d59630e39e8d52727c30017dc91c5388234538c70d127713d2bc222cc"
       }
     ],
     "audit": [
@@ -727854,6 +727916,60 @@
         },
         "prevHash": "c210c716a0b213b70878536407cb1953db1fd2c49143867f96819bd2f7d4a254",
         "hash": "d45348344cc5f84ef2570c38737d34010a8b0e372093d4806a788f8036829609"
+      },
+      {
+        "seq": 11434,
+        "id": "aud_mxlq9yyu_q_x9yzao",
+        "ts": "2026-12-13T10:55:52.134Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱2,000.00 · Towel ×2 · CALVIN",
+        "details": {
+          "ref": 20935,
+          "id": "txn_mxlq9yyu_p_q1ie2b",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "CALVIN",
+          "room": "409"
+        },
+        "prevHash": "d45348344cc5f84ef2570c38737d34010a8b0e372093d4806a788f8036829609",
+        "hash": "db396e6bc992a0351ad83124c8cf757ed6677d80f53de4ff0364d07e785a7dd4"
+      },
+      {
+        "seq": 11435,
+        "id": "aud_mxlqa7wr_r_u8o5dv",
+        "ts": "2026-12-13T10:56:03.723Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 86000,
+          "entries": 20935
+        },
+        "prevHash": "db396e6bc992a0351ad83124c8cf757ed6677d80f53de4ff0364d07e785a7dd4",
+        "hash": "79fbb6a75e5fe92608c2150fc2975074204334db749728f600fb15c95c743e86"
+      },
+      {
+        "seq": 11436,
+        "id": "aud_mxlqabpq_t_66zvjp",
+        "ts": "2026-12-13T10:56:08.654Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱1,000.00 · Towel ×1 · ANABEL",
+        "details": {
+          "ref": 20936,
+          "id": "txn_mxlqabpp_s_q7wvib",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "ANABEL",
+          "room": "208"
+        },
+        "prevHash": "79fbb6a75e5fe92608c2150fc2975074204334db749728f600fb15c95c743e86",
+        "hash": "2414471f3a49ca0059498555ec542078d599fc39b4abf1caef509f1d279cbd50"
       }
     ],
     "towels": [
