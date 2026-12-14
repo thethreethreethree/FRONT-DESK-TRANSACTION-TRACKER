@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "James",
-    "exportedAt": "2026-12-14T03:42:19.800Z",
+    "exportedAt": "2026-12-14T03:43:24.018Z",
     "version": 1,
-    "coh": 64000,
-    "entries": 20974,
-    "auditEvents": 11519,
+    "coh": 65000,
+    "entries": 20975,
+    "auditEvents": 11521,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,7 +41,7 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-14T03:42:13.419Z",
+        "lastBackupAt": "2026-12-14T03:42:46.990Z",
         "lastBackupSha": "e0b17bb4251f1ffd71b2b89b90c40e03a55d7a2f"
       },
       "towelTracker": {
@@ -534389,6 +534389,37 @@
         "reversesId": null,
         "prevHash": "9924d85de2d9e16749d0c86e308d3df2a5340a5b6ad892d848d7d4a0670e2647",
         "hash": "7bc5291d1b69d3cfe525405c2405154a8c37f927fe1e945f201edd48634270f3"
+      },
+      {
+        "seq": 20975,
+        "id": "txn_mxmq91r5_1j_fdt2x4",
+        "ts": "2026-12-14T03:42:55.265Z",
+        "kind": "reversal",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "LIAM",
+        "room": "204",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-14",
+        "staff": "James",
+        "staffRole": "manager",
+        "note": "VOID of #20973 (refund Towel LIAM). Reason: ENCODE WRONG NAME",
+        "towelNo": "189",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": "txn_mxmpxnpl_19_pu6dad",
+        "prevHash": "7bc5291d1b69d3cfe525405c2405154a8c37f927fe1e945f201edd48634270f3",
+        "hash": "e07cfc1ed99ae84484e25a7cb0f12545fd87f80d6ee066ca659ac4f6da656170"
       }
     ],
     "audit": [
@@ -730562,6 +730593,38 @@
         },
         "prevHash": "354a2a8b350b2b3f51fc934f3ca544d3875f0d63360191d5d3685ef6dcb4c635",
         "hash": "b5e913b3021a845bbafa439342ef0a7cfb90fafe28ecaaf14d7ea0211278ea68"
+      },
+      {
+        "seq": 11520,
+        "id": "aud_mxmq8vda_1i_kdugd3",
+        "ts": "2026-12-14T03:42:46.990Z",
+        "actor": "James",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 64000,
+          "entries": 20974
+        },
+        "prevHash": "b5e913b3021a845bbafa439342ef0a7cfb90fafe28ecaaf14d7ea0211278ea68",
+        "hash": "b55c419014fa0a6b0a8d13f7428498235164af4ffc957c8e82eb978a07f01f1e"
+      },
+      {
+        "seq": 11521,
+        "id": "aud_mxmq91r5_1k_5a2zaw",
+        "ts": "2026-12-14T03:42:55.265Z",
+        "actor": "James",
+        "role": "manager",
+        "action": "txn.void",
+        "what": "Voided #20973 (refund Towel · LIAM · ₱1,000.00)",
+        "details": {
+          "ref": 20973,
+          "reversalSeq": 20975,
+          "reason": "ENCODE WRONG NAME"
+        },
+        "prevHash": "b55c419014fa0a6b0a8d13f7428498235164af4ffc957c8e82eb978a07f01f1e",
+        "hash": "f5d72bafd0e4d6fed35de626e2e1397e0a193cf6585c065b49173ba3b4b47524"
       }
     ],
     "towels": [
