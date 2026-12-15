@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "DARREN",
-    "exportedAt": "2026-12-15T12:09:06.117Z",
+    "writtenBy": "Kianne",
+    "exportedAt": "2026-12-15T12:09:57.200Z",
     "version": 1,
-    "coh": 88000,
-    "entries": 21046,
-    "auditEvents": 11675,
+    "coh": 87000,
+    "entries": 21047,
+    "auditEvents": 11679,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,7 +41,7 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-15T11:38:45.468Z",
+        "lastBackupAt": "2026-12-15T12:09:16.920Z",
         "lastBackupSha": "b3b1c7229049f9c8970d88e5979702a10c5b3941"
       },
       "towelTracker": {
@@ -536621,6 +536621,37 @@
         "reversesId": null,
         "prevHash": "ce9ee2bfef44dd49aa91cc79e59fc36585189ad1f87b88d7a75628445ea1fcb0",
         "hash": "81d3eb2d976605480ba2b5492fb964ec6b114c09965d4ce7613d3094884d4270"
+      },
+      {
+        "seq": 21047,
+        "id": "txn_mxonshgo_7j_ci7j2g",
+        "ts": "2026-12-15T12:09:35.592Z",
+        "kind": "reversal",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "Emi Nicholls",
+        "room": "409",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-15",
+        "staff": "DARREN",
+        "staffRole": "manager",
+        "note": "VOID of #21037 (deposit Towel Emi Nicholls). Reason: WRONG INPUT OF NAMES.",
+        "towelNo": "403",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": "txn_mxom3eax_6m_79u1x6",
+        "prevHash": "81d3eb2d976605480ba2b5492fb964ec6b114c09965d4ce7613d3094884d4270",
+        "hash": "cf79d9ded22a90e210a7d7b2bd5d9d4f2253aa68ad33a72ab92fb79480df09a3"
       }
     ],
     "audit": [
@@ -735479,6 +735510,64 @@
         },
         "prevHash": "22c68f987448a0be8b20062ff09f53481a60d49019381596668bbecc597c97c9",
         "hash": "dbcdf92175e242c47cd1898c195bebace1b088954af426e008f829f112310e44"
+      },
+      {
+        "seq": 11676,
+        "id": "aud_mxons320_7i_frmsin",
+        "ts": "2026-12-15T12:09:16.920Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 88000,
+          "entries": 21046
+        },
+        "prevHash": "dbcdf92175e242c47cd1898c195bebace1b088954af426e008f829f112310e44",
+        "hash": "df5efb4a3830143304365167334371a582569354fb471d00d2c6846afc9b8693"
+      },
+      {
+        "seq": 11677,
+        "id": "aud_mxonshgo_7k_vnhxod",
+        "ts": "2026-12-15T12:09:35.592Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "txn.void",
+        "what": "Voided #21037 (deposit Towel · Emi Nicholls · ₱1,000.00)",
+        "details": {
+          "ref": 21037,
+          "reversalSeq": 21047,
+          "reason": "WRONG INPUT OF NAMES."
+        },
+        "prevHash": "df5efb4a3830143304365167334371a582569354fb471d00d2c6846afc9b8693",
+        "hash": "22df58746568af7212d2e9b512139f1941bfe286d04bdefd80bd68404aea7108"
+      },
+      {
+        "seq": 11678,
+        "id": "aud_mxonslwa_7l_d5bo4k",
+        "ts": "2026-12-15T12:09:41.338Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "auth.logout",
+        "what": "DARREN signed out",
+        "details": {},
+        "prevHash": "22df58746568af7212d2e9b512139f1941bfe286d04bdefd80bd68404aea7108",
+        "hash": "3359792f68deeaca3b9bfa49ec28e8f11424427fdc7d0e39d85bce07800f7780"
+      },
+      {
+        "seq": 11679,
+        "id": "aud_mxonsspc_7m_2bo2v6",
+        "ts": "2026-12-15T12:09:50.160Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "auth.login",
+        "what": "Kianne signed in as staff",
+        "details": {
+          "role": "staff"
+        },
+        "prevHash": "3359792f68deeaca3b9bfa49ec28e8f11424427fdc7d0e39d85bce07800f7780",
+        "hash": "2d5d4452056503c9aec39cdfe5592d1e05bc75be071306728d80a151ca15a20d"
       }
     ],
     "towels": [
