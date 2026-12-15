@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "darren",
-    "exportedAt": "2026-12-15T10:31:47.065Z",
+    "exportedAt": "2026-12-15T10:37:17.020Z",
     "version": 1,
     "coh": 65000,
     "entries": 21032,
-    "auditEvents": 11642,
+    "auditEvents": 11645,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 284,
+    "travelistaEntries": 286,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-15T10:26:03.282Z",
-        "lastBackupSha": "6f35a5a1150fecd7d91d3f60708d5cd3c29dbba8"
+        "lastBackupAt": "2026-12-15T10:32:53.017Z",
+        "lastBackupSha": "7fe850e632ef887b7d7b22193e6032865b7884e6"
       },
       "towelTracker": {
         "enabled": true,
@@ -734477,6 +734477,58 @@
         },
         "prevHash": "49cf25c536e389a5e82bc38e8772c0e17d18cfeca5138ab419134f39a7d748df",
         "hash": "915070eab1695a77cddfa8ee95f13541cae48d17c9dbcdf6c10a947fb24b5b3c"
+      },
+      {
+        "seq": 11643,
+        "id": "aud_mxokc461_8_on03bc",
+        "ts": "2026-12-15T10:32:53.017Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 65000,
+          "entries": 21032
+        },
+        "prevHash": "915070eab1695a77cddfa8ee95f13541cae48d17c9dbcdf6c10a947fb24b5b3c",
+        "hash": "ec7fc49eff2ca04c7ef10f2324dfae5c5fb20295cca8bb6bba6b2a8efa636499"
+      },
+      {
+        "seq": 11644,
+        "id": "aud_mxokfsrc_a_35knl2",
+        "ts": "2026-12-15T10:35:44.856Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "tv.payout.create",
+        "what": "Travelista payout #285 · ₱39,250 · travelista → Travelista (Cash)",
+        "details": {
+          "ref": 285,
+          "id": "tv_mxokfsrb_9_82s2qn",
+          "amount": 39250,
+          "payoutType": "travelista",
+          "payee": "Travelista"
+        },
+        "prevHash": "ec7fc49eff2ca04c7ef10f2324dfae5c5fb20295cca8bb6bba6b2a8efa636499",
+        "hash": "3f5bd558a64303d947e58b930bde865720078e95164efa67645d6f4a2f4d3b5c"
+      },
+      {
+        "seq": 11645,
+        "id": "aud_mxokg9zy_c_6y86sb",
+        "ts": "2026-12-15T10:36:07.198Z",
+        "actor": "darren",
+        "role": "manager",
+        "action": "tv.payout.create",
+        "what": "Travelista payout #286 · ₱7,300 · commission → Office (Cash)",
+        "details": {
+          "ref": 286,
+          "id": "tv_mxokg9zy_b_ct7uql",
+          "amount": 7300,
+          "payoutType": "commission",
+          "payee": "Office"
+        },
+        "prevHash": "3f5bd558a64303d947e58b930bde865720078e95164efa67645d6f4a2f4d3b5c",
+        "hash": "032952199818dfa2db3ec4ba1841dd62152e522df2cddb1334421d84a900a149"
       }
     ],
     "towels": [
@@ -755111,6 +755163,78 @@
           "reversesKind": null,
           "prevHash": "ee29e765e53f607b85940fcd3d398f9a079d14426702a6b935eba91b52c206f8",
           "hash": "8c8d307a05ec64aa2c1fccc8543c1617689e0e174c84ff76e30174126e93b2a7"
+        },
+        {
+          "seq": 285,
+          "id": "tv_mxokfsrb_9_82s2qn",
+          "ts": "2026-12-15T10:35:44.855Z",
+          "kind": "payout",
+          "direction": -1,
+          "amount": 39250,
+          "departureDate": "",
+          "guest": "",
+          "destination": "",
+          "destinationId": null,
+          "pax": null,
+          "fare": null,
+          "fareBasis": "",
+          "total": 0,
+          "travelistaShare": 0,
+          "commission": 0,
+          "bookedBy": "",
+          "remarks": "",
+          "payoutType": "travelista",
+          "payee": "Travelista",
+          "method": "Cash",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-A",
+          "staff": "darren",
+          "staffRole": "manager",
+          "businessDate": "2026-12-15",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "8c8d307a05ec64aa2c1fccc8543c1617689e0e174c84ff76e30174126e93b2a7",
+          "hash": "8910c5ef5e37fc2b87ed801d8f3f2ed9c97ad3e9946277de75f64ebc7af6393f"
+        },
+        {
+          "seq": 286,
+          "id": "tv_mxokg9zy_b_ct7uql",
+          "ts": "2026-12-15T10:36:07.198Z",
+          "kind": "payout",
+          "direction": -1,
+          "amount": 7300,
+          "departureDate": "",
+          "guest": "",
+          "destination": "",
+          "destinationId": null,
+          "pax": null,
+          "fare": null,
+          "fareBasis": "",
+          "total": 0,
+          "travelistaShare": 0,
+          "commission": 0,
+          "bookedBy": "",
+          "remarks": "",
+          "payoutType": "commission",
+          "payee": "Office",
+          "method": "Cash",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-A",
+          "staff": "darren",
+          "staffRole": "manager",
+          "businessDate": "2026-12-15",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "8910c5ef5e37fc2b87ed801d8f3f2ed9c97ad3e9946277de75f64ebc7af6393f",
+          "hash": "563fbd075339c5149a1b7de04d963055106517d07d610e3d6ab724d8e74e6898"
         }
       ]
     }
