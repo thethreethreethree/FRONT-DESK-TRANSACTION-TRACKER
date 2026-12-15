@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "DARREN",
-    "exportedAt": "2026-12-15T12:23:23.964Z",
+    "writtenBy": "Kianne",
+    "exportedAt": "2026-12-15T12:24:28.994Z",
     "version": 1,
-    "coh": 93000,
-    "entries": 21052,
-    "auditEvents": 11692,
+    "coh": 92000,
+    "entries": 21053,
+    "auditEvents": 11696,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-15T12:23:14.529Z",
-        "lastBackupSha": "cb4efefdd293225f2df33503c05ef88f29fee08f"
+        "lastBackupAt": "2026-12-15T12:23:46.322Z",
+        "lastBackupSha": "40ebee13429c75e3c6ef602be659fe302d7e1712"
       },
       "towelTracker": {
         "enabled": true,
@@ -536807,6 +536807,37 @@
         "reversesId": null,
         "prevHash": "348ea6c0fefe6b340375dd4aba035ebc663e848b7fbd8e5121c99a69da85a77a",
         "hash": "65aaf48cd7474db249aeba61ea2c71f3dbab30f513f76862a834be6075bd31da"
+      },
+      {
+        "seq": 21053,
+        "id": "txn_mxooawwk_86_auwtr6",
+        "ts": "2026-12-15T12:23:55.412Z",
+        "kind": "reversal",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "Dachi Khechuashvili",
+        "room": "304",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-15",
+        "staff": "DARREN",
+        "staffRole": "manager",
+        "note": "VOID of #21052 (deposit Towel Dachi Khechuashvili). Reason: SHOULD BE ID DEPO, NOT 1K DEPO.",
+        "towelNo": "94",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": "txn_mxoo7j9d_7z_oymth9",
+        "prevHash": "65aaf48cd7474db249aeba61ea2c71f3dbab30f513f76862a834be6075bd31da",
+        "hash": "78dff9bbe7e5b05f5a70f348bc0978aa435094ba6f18310e499a7c85c5a9bc20"
       }
     ],
     "audit": [
@@ -735940,6 +735971,64 @@
         },
         "prevHash": "26d1968c0a10d417d77b6451d7a03ae13e8a3cb919d45d9edff09d0565620464",
         "hash": "3ffbef17d261e516953f67bd8570cbde981bfe8e33e9263f0c2ed114178af886"
+      },
+      {
+        "seq": 11693,
+        "id": "aud_mxooapw2_85_kbhc5n",
+        "ts": "2026-12-15T12:23:46.322Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 93000,
+          "entries": 21052
+        },
+        "prevHash": "3ffbef17d261e516953f67bd8570cbde981bfe8e33e9263f0c2ed114178af886",
+        "hash": "77bd3d43cd07a5e8f264cb658d26aff90beee3b29d64974e576f180dceaaabf9"
+      },
+      {
+        "seq": 11694,
+        "id": "aud_mxooawwl_87_v87o84",
+        "ts": "2026-12-15T12:23:55.413Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "txn.void",
+        "what": "Voided #21052 (deposit Towel · Dachi Khechuashvili · ₱1,000.00)",
+        "details": {
+          "ref": 21052,
+          "reversalSeq": 21053,
+          "reason": "SHOULD BE ID DEPO, NOT 1K DEPO."
+        },
+        "prevHash": "77bd3d43cd07a5e8f264cb658d26aff90beee3b29d64974e576f180dceaaabf9",
+        "hash": "9c1ee83cc734853ff0da9830bc17f21bbc8f451e0ac05aa68027e7e65f19c7e2"
+      },
+      {
+        "seq": 11695,
+        "id": "aud_mxooayio_88_ubcm25",
+        "ts": "2026-12-15T12:23:57.504Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "auth.logout",
+        "what": "DARREN signed out",
+        "details": {},
+        "prevHash": "9c1ee83cc734853ff0da9830bc17f21bbc8f451e0ac05aa68027e7e65f19c7e2",
+        "hash": "7a216532cc978594cdd8fab73efaf5b7bc55436110018f8480dbf4df9deeddcf"
+      },
+      {
+        "seq": 11696,
+        "id": "aud_mxoob5ra_89_mpp05z",
+        "ts": "2026-12-15T12:24:06.886Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "auth.login",
+        "what": "Kianne signed in as staff",
+        "details": {
+          "role": "staff"
+        },
+        "prevHash": "7a216532cc978594cdd8fab73efaf5b7bc55436110018f8480dbf4df9deeddcf",
+        "hash": "f787f41f780e612a528c25f54883f4ba5c580572f13d27e5da584b609083723c"
       }
     ],
     "towels": [
