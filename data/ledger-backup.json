@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Chalyn",
-    "exportedAt": "2026-12-15T04:26:10.942Z",
+    "exportedAt": "2026-12-15T04:28:03.171Z",
     "version": 1,
-    "coh": 63000,
-    "entries": 21028,
-    "auditEvents": 11626,
+    "coh": 62000,
+    "entries": 21029,
+    "auditEvents": 11628,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-15T04:25:07.215Z",
-        "lastBackupSha": "5fa724c281c27ae004431d4491c21f8af66be9c9"
+        "lastBackupAt": "2026-12-15T04:26:39.758Z",
+        "lastBackupSha": "9b9acbc0bef4f1aea3087f97da7f7f02588181e7"
       },
       "towelTracker": {
         "enabled": true,
@@ -536063,6 +536063,37 @@
         "reversesId": null,
         "prevHash": "e999fdff93e67a501e73c3c71c41820afe95b2981a29dcd3c16ae4292c780fc6",
         "hash": "ddbdb7de994d999495fdab6167ef76b84cecd2939c3a932719741aae16ad64c2"
+      },
+      {
+        "seq": 21029,
+        "id": "txn_mxo78ppk_5u_sjdnm3",
+        "ts": "2026-12-15T04:26:19.304Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "Camila",
+        "room": "202",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-15",
+        "staff": "Chalyn",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "98",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20757,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "ddbdb7de994d999495fdab6167ef76b84cecd2939c3a932719741aae16ad64c2",
+        "hash": "97b5b278a426578c354e6a270215157c5553c38be5b8d0f76e3fbca5c3cab025"
       }
     ],
     "audit": [
@@ -734087,6 +734118,41 @@
         },
         "prevHash": "5a8aea69425ac22bba1905fbb80faec6e132c29746ff5c8023753369bcfca553",
         "hash": "c52be478f480b2fae4cf996f0777fbbed5948efaefe8bd70da614f0d75fa2de8"
+      },
+      {
+        "seq": 11627,
+        "id": "aud_mxo78ppk_5v_jv65vn",
+        "ts": "2026-12-15T04:26:19.304Z",
+        "actor": "Chalyn",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · Camila",
+        "details": {
+          "ref": 21029,
+          "id": "txn_mxo78ppk_5u_sjdnm3",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "Camila",
+          "room": "202"
+        },
+        "prevHash": "c52be478f480b2fae4cf996f0777fbbed5948efaefe8bd70da614f0d75fa2de8",
+        "hash": "f10a948a075aa354ede1501f90ecf267fd317afaeccca92d3003d1bf2ba106fe"
+      },
+      {
+        "seq": 11628,
+        "id": "aud_mxo795m5_5w_h09smn",
+        "ts": "2026-12-15T04:26:39.917Z",
+        "actor": "Chalyn",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 63000,
+          "entries": 21029
+        },
+        "prevHash": "f10a948a075aa354ede1501f90ecf267fd317afaeccca92d3003d1bf2ba106fe",
+        "hash": "612180d0d47c7bab91287722c67eb270b0af878a8f0567d7cfa4571005b6c5b4"
       }
     ],
     "towels": [
