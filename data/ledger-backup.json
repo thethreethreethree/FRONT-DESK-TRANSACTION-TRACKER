@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Marie",
-    "exportedAt": "2026-12-17T10:46:27.670Z",
+    "exportedAt": "2026-12-17T10:47:34.113Z",
     "version": 1,
     "coh": 80200,
     "entries": 21150,
-    "auditEvents": 11870,
+    "auditEvents": 11872,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 289,
+    "travelistaEntries": 290,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-17T10:45:00.897Z",
-        "lastBackupSha": "91ff468c21a9ca252de4e3b96e5994751741d5e7"
+        "lastBackupAt": "2026-12-17T10:47:27.099Z",
+        "lastBackupSha": "d774e05784d38dc56eaf37c2e998637392cdde29"
       },
       "towelTracker": {
         "enabled": true,
@@ -742083,6 +742083,43 @@
         },
         "prevHash": "092132d97f27015001c38e2271f67648dcd2c452ff464537850255f9b95c7f9a",
         "hash": "7b2c6dae3fa03951b11413a8eead9ee490803ac297dbff79d2abc6917968c425"
+      },
+      {
+        "seq": 11871,
+        "id": "aud_mxrfqbxc_1d_jjc7fm",
+        "ts": "2026-12-17T10:47:16.704Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "tv.booking.create",
+        "what": "Travelista booking #290 · markus reitmair · PPS SHARING VAN ×1 pax · ₱750 (commission ₱100)",
+        "details": {
+          "ref": 290,
+          "id": "tv_mxrfqbxb_1c_c7p31w",
+          "guest": "markus reitmair",
+          "destination": "PPS SHARING VAN",
+          "pax": 1,
+          "total": 750,
+          "commission": 100,
+          "bookedBy": "MARIE"
+        },
+        "prevHash": "7b2c6dae3fa03951b11413a8eead9ee490803ac297dbff79d2abc6917968c425",
+        "hash": "b9588c9e6f6cbe0fb55cafda33938cd49cf15c068ffbd2f16997c787c877a9f8"
+      },
+      {
+        "seq": 11872,
+        "id": "aud_mxrfqk1v_1e_dl9sim",
+        "ts": "2026-12-17T10:47:27.235Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 80200,
+          "entries": 21150
+        },
+        "prevHash": "b9588c9e6f6cbe0fb55cafda33938cd49cf15c068ffbd2f16997c787c877a9f8",
+        "hash": "7f1f3d85c011847dc0c03c13d13907c7f59608fcf07f5f4911d97d9397336d48"
       }
     ],
     "towels": [
@@ -762897,6 +762934,42 @@
           "reversesKind": null,
           "prevHash": "3205840ef43c86f8caa8d4187fe9fefbdaba6e74ac08689450bdb8d9c3f8ec3d",
           "hash": "68c2efa84608334244c58d277773b847e7e1a3bb8ca08b515cff5901bbd195a1"
+        },
+        {
+          "seq": 290,
+          "id": "tv_mxrfqbxb_1c_c7p31w",
+          "ts": "2026-12-17T10:47:16.703Z",
+          "kind": "booking",
+          "direction": 1,
+          "amount": 750,
+          "departureDate": "2026-12-17",
+          "guest": "markus reitmair",
+          "destination": "PPS SHARING VAN",
+          "destinationId": "dest_msrh2ktf_d_xyn4hg",
+          "pax": 1,
+          "fare": 750,
+          "fareBasis": "per_pax",
+          "total": 750,
+          "travelistaShare": 650,
+          "commission": 100,
+          "bookedBy": "MARIE",
+          "remarks": "",
+          "payoutType": "",
+          "payee": "",
+          "method": "",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-B",
+          "staff": "Marie",
+          "staffRole": "staff",
+          "businessDate": "2026-12-17",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "68c2efa84608334244c58d277773b847e7e1a3bb8ca08b515cff5901bbd195a1",
+          "hash": "a9f10dc838cf8e8e81d8992d7bf1fb79315019e7eab25192d580ce6b98dad0ce"
         }
       ]
     }
