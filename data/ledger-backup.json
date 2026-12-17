@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-17T04:01:46.400Z",
+    "exportedAt": "2026-12-17T04:02:24.984Z",
     "version": 1,
-    "coh": 77200,
-    "entries": 21134,
-    "auditEvents": 11841,
+    "coh": 74200,
+    "entries": 21136,
+    "auditEvents": 11844,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-17T04:00:50.115Z",
-        "lastBackupSha": "13d3ef5fa7c7694a6471bde7d8b1278b8d9f0613"
+        "lastBackupAt": "2026-12-17T04:02:18.297Z",
+        "lastBackupSha": "1591bd82c4f39acf0ea750a6c1460b10327fa9b1"
       },
       "towelTracker": {
         "enabled": true,
@@ -539349,6 +539349,68 @@
         "reversesId": null,
         "prevHash": "a34af1785761232471fd6e0f41398a31d24c8fe54948cefeb724e665eaf39c4f",
         "hash": "89e36035257e26b09040e6c0cf6705843cb091d060888984df9f4e7deb8de492"
+      },
+      {
+        "seq": 21135,
+        "id": "txn_mxr191v9_3_dxxi2h",
+        "ts": "2026-12-17T04:01:55.893Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "SAMMY",
+        "room": "309",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-17",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "400",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20932,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "89e36035257e26b09040e6c0cf6705843cb091d060888984df9f4e7deb8de492",
+        "hash": "039000a41068027d8026fe79b7666938e167fc8c52964976653c56b0e2390f1d"
+      },
+      {
+        "seq": 21136,
+        "id": "txn_mxr19d1w_5_2clcuh",
+        "ts": "2026-12-17T04:02:10.388Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 2000,
+        "amount": 2000,
+        "direction": -1,
+        "guest": "Hannah",
+        "room": "207",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-17",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "433 127",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 20991,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "039000a41068027d8026fe79b7666938e167fc8c52964976653c56b0e2390f1d",
+        "hash": "158336fca04c5ab6934f024f41af2acebbed97999a2cf009f0a63fe9f8bbcb30"
       }
     ],
     "audit": [
@@ -741083,6 +741145,60 @@
         },
         "prevHash": "24125c4eb078caa053a29af4551511e70fcdbc8a9c02503ad6f684014ba30a01",
         "hash": "18ccbe69d4eef4dbc038f650f4eb374f848da490e36ef1ad2d599a4aa8fd38d5"
+      },
+      {
+        "seq": 11842,
+        "id": "aud_mxr191v9_4_lpdcpx",
+        "ts": "2026-12-17T04:01:55.893Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · SAMMY",
+        "details": {
+          "ref": 21135,
+          "id": "txn_mxr191v9_3_dxxi2h",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "SAMMY",
+          "room": "309"
+        },
+        "prevHash": "18ccbe69d4eef4dbc038f650f4eb374f848da490e36ef1ad2d599a4aa8fd38d5",
+        "hash": "19dd997dc597d08a718f6e53c7751b19dc010348288111b409c0fdb8933a71e9"
+      },
+      {
+        "seq": 11843,
+        "id": "aud_mxr19d1x_6_i4axuu",
+        "ts": "2026-12-17T04:02:10.389Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱2,000.00 · Towel ×1 · Hannah",
+        "details": {
+          "ref": 21136,
+          "id": "txn_mxr19d1w_5_2clcuh",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "Hannah",
+          "room": "207"
+        },
+        "prevHash": "19dd997dc597d08a718f6e53c7751b19dc010348288111b409c0fdb8933a71e9",
+        "hash": "a4619f07d7d7ce140ffe3bca6f6c254b9842a0ba846f3cad6e34acb56708baaa"
+      },
+      {
+        "seq": 11844,
+        "id": "aud_mxr19j5l_7_gskt7p",
+        "ts": "2026-12-17T04:02:18.297Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 77200,
+          "entries": 21136
+        },
+        "prevHash": "a4619f07d7d7ce140ffe3bca6f6c254b9842a0ba846f3cad6e34acb56708baaa",
+        "hash": "cf91e753042fefad48765800d7ad6554f7590694f28b5c7d311394a951f7fe29"
       }
     ],
     "towels": [
