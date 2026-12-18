@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-18T04:27:22.004Z",
+    "exportedAt": "2026-12-18T04:30:34.908Z",
     "version": 1,
     "coh": 78200,
-    "entries": 21170,
-    "auditEvents": 11907,
+    "entries": 21172,
+    "auditEvents": 11910,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-18T04:27:13.265Z",
-        "lastBackupSha": "0a39ee1f73bfa243634f493a65e8b966c4b2dfe3"
+        "lastBackupAt": "2026-12-18T04:27:32.643Z",
+        "lastBackupSha": "50d8d4da3f3688e72fc57ca64842279b7ce2a71e"
       },
       "towelTracker": {
         "enabled": true,
@@ -540465,6 +540465,68 @@
         "reversesId": null,
         "prevHash": "8a2f14add28cee439f13eec6a65da0846f6acc640fb06ff6d2167f8c9a571c6a",
         "hash": "e41527cbb0da1cff9c5c9ccd6e09f3644d394f140a437d7ea12360a69c9b9979"
+      },
+      {
+        "seq": 21171,
+        "id": "txn_mxshph1q_2z_x3r891",
+        "ts": "2026-12-18T04:30:22.094Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": 1,
+        "guest": "JAKUB MAROSZ",
+        "room": "403",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-18",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "267",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "e41527cbb0da1cff9c5c9ccd6e09f3644d394f140a437d7ea12360a69c9b9979",
+        "hash": "e85b24de4202e330c3a150068abe6b179540ba8fd9a89ac3b0d254e13af76c85"
+      },
+      {
+        "seq": 21172,
+        "id": "txn_mxshpll9_31_15124t",
+        "ts": "2026-12-18T04:30:27.981Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "JAKUB MAROSZ",
+        "room": "403",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-18",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "267",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21171,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "e85b24de4202e330c3a150068abe6b179540ba8fd9a89ac3b0d254e13af76c85",
+        "hash": "1dfd0fa0b06c9671ffa35efe10ebc1a4e84848475a610b572d449fc913ef6d0a"
       }
     ],
     "audit": [
@@ -743354,6 +743416,60 @@
         },
         "prevHash": "83e256838ffaceeb5c9e92b6d6d04e0f17ac915c20d4ede8671f223e019fd135",
         "hash": "666e857742cb28c1da127f40323a74b26632b7b7100616751d735f3600dbe0f8"
+      },
+      {
+        "seq": 11908,
+        "id": "aud_mxshluar_2y_swx64v",
+        "ts": "2026-12-18T04:27:32.643Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 78200,
+          "entries": 21170
+        },
+        "prevHash": "666e857742cb28c1da127f40323a74b26632b7b7100616751d735f3600dbe0f8",
+        "hash": "b9867be328fab49794c4f12784257db23e4ae5347ff99a8a46020298794a1655"
+      },
+      {
+        "seq": 11909,
+        "id": "aud_mxshph1q_30_2is1qe",
+        "ts": "2026-12-18T04:30:22.094Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱1,000.00 · Towel ×1 · JAKUB MAROSZ",
+        "details": {
+          "ref": 21171,
+          "id": "txn_mxshph1q_2z_x3r891",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "JAKUB MAROSZ",
+          "room": "403"
+        },
+        "prevHash": "b9867be328fab49794c4f12784257db23e4ae5347ff99a8a46020298794a1655",
+        "hash": "e0870f723eab345fdb9eac68a0a20ee3c39d977554ac385767aaebb681186330"
+      },
+      {
+        "seq": 11910,
+        "id": "aud_mxshpll9_32_rm0oym",
+        "ts": "2026-12-18T04:30:27.981Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · JAKUB MAROSZ",
+        "details": {
+          "ref": 21172,
+          "id": "txn_mxshpll9_31_15124t",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "JAKUB MAROSZ",
+          "room": "403"
+        },
+        "prevHash": "e0870f723eab345fdb9eac68a0a20ee3c39d977554ac385767aaebb681186330",
+        "hash": "a88cdd2f2fdf122a1a3d3fce848ed74dc682521232db7033cf2af18a184298e3"
       }
     ],
     "towels": [
