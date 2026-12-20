@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Rebecca",
-    "exportedAt": "2026-12-20T04:17:11.927Z",
+    "exportedAt": "2026-12-20T04:17:32.570Z",
     "version": 1,
-    "coh": 69200,
-    "entries": 21259,
-    "auditEvents": 12107,
+    "coh": 68000,
+    "entries": 21261,
+    "auditEvents": 12110,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-20T04:16:43.727Z",
-        "lastBackupSha": "958d7a95c7ea4febe624f90f8ea8dd359cff971d"
+        "lastBackupAt": "2026-12-20T04:17:25.506Z",
+        "lastBackupSha": "0e73fc1010820f441862b1bf981f45f24c1d84b5"
       },
       "towelTracker": {
         "enabled": true,
@@ -543224,6 +543224,68 @@
         "reversesId": null,
         "prevHash": "b9fecd907757c8657cad3f475ec14cd5acbf31cba6d3c190f6faa97124612248",
         "hash": "72bf8f3568f302ce0657891862818b2454b1d3c9379932aa1f0156e2830204a2"
+      },
+      {
+        "seq": 21260,
+        "id": "txn_mxvc4b48_m_x7xeb1",
+        "ts": "2026-12-20T04:17:15.080Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "NOELLE",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-20",
+        "staff": "Rebecca",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "134",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21110,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "72bf8f3568f302ce0657891862818b2454b1d3c9379932aa1f0156e2830204a2",
+        "hash": "ea39de445feb86cbe3b29c8a386725ef807f72f2d500ba2976cbc25e9785a1ae"
+      },
+      {
+        "seq": 21261,
+        "id": "txn_mxvc4gpk_o_d8pkuh",
+        "ts": "2026-12-20T04:17:22.328Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc8_3_0avyxn",
+        "itemName": "Padlock",
+        "qty": 1,
+        "unitAmount": 200,
+        "amount": 200,
+        "direction": -1,
+        "guest": "Mathew Soulliere",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-20",
+        "staff": "Rebecca",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21056,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "ea39de445feb86cbe3b29c8a386725ef807f72f2d500ba2976cbc25e9785a1ae",
+        "hash": "46baeb750625359e810dd867bacacd36f8667f5124eb70d75dae9de3b1f95011"
       }
     ],
     "audit": [
@@ -749575,6 +749637,60 @@
         },
         "prevHash": "7e94963e5566c9156d3bf894644f3ab341e828837c3074317c5f30d83f4c353d",
         "hash": "8049d30afb90836c4c18e3b1197f0c93836f05b20ea0ed0d19cb389facc57288"
+      },
+      {
+        "seq": 12108,
+        "id": "aud_mxvc4b48_n_8mkm1k",
+        "ts": "2026-12-20T04:17:15.080Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · NOELLE",
+        "details": {
+          "ref": 21260,
+          "id": "txn_mxvc4b48_m_x7xeb1",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "NOELLE",
+          "room": "209"
+        },
+        "prevHash": "8049d30afb90836c4c18e3b1197f0c93836f05b20ea0ed0d19cb389facc57288",
+        "hash": "9afb9010fe67c030fe3fbb4c661db083b685addc008478f947d45325cfe9d385"
+      },
+      {
+        "seq": 12109,
+        "id": "aud_mxvc4gpk_p_jea2sq",
+        "ts": "2026-12-20T04:17:22.328Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱200.00 · Padlock ×1 · Mathew Soulliere",
+        "details": {
+          "ref": 21261,
+          "id": "txn_mxvc4gpk_o_d8pkuh",
+          "amount": 200,
+          "item": "Padlock",
+          "guest": "Mathew Soulliere",
+          "room": "209"
+        },
+        "prevHash": "9afb9010fe67c030fe3fbb4c661db083b685addc008478f947d45325cfe9d385",
+        "hash": "0d3860cc38bf5f51b01b7f9887450cf6e9c1a7a297a2cabd3a3b97a3f870d418"
+      },
+      {
+        "seq": 12110,
+        "id": "aud_mxvc4j5u_q_1m2xr9",
+        "ts": "2026-12-20T04:17:25.506Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 69200,
+          "entries": 21261
+        },
+        "prevHash": "0d3860cc38bf5f51b01b7f9887450cf6e9c1a7a297a2cabd3a3b97a3f870d418",
+        "hash": "11c736c4d40ff66bc359a9fbd6938ef1141f1dbb5a0ee14b8e874b08374f7d40"
       }
     ],
     "towels": [
