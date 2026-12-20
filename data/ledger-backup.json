@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Rebecca",
-    "exportedAt": "2026-12-20T04:17:32.570Z",
+    "exportedAt": "2026-12-20T04:19:28.575Z",
     "version": 1,
     "coh": 68000,
-    "entries": 21261,
-    "auditEvents": 12110,
+    "entries": 21262,
+    "auditEvents": 12112,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-20T04:17:25.506Z",
-        "lastBackupSha": "0e73fc1010820f441862b1bf981f45f24c1d84b5"
+        "lastBackupAt": "2026-12-20T04:17:47.981Z",
+        "lastBackupSha": "d2f52111b0e6fefc65dfe3d134f639ba42f9f98b"
       },
       "towelTracker": {
         "enabled": true,
@@ -543286,6 +543286,37 @@
         "reversesId": null,
         "prevHash": "ea39de445feb86cbe3b29c8a386725ef807f72f2d500ba2976cbc25e9785a1ae",
         "hash": "46baeb750625359e810dd867bacacd36f8667f5124eb70d75dae9de3b1f95011"
+      },
+      {
+        "seq": 21262,
+        "id": "txn_mxvc70vu_s_rsdd2q",
+        "ts": "2026-12-20T04:19:21.786Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 0,
+        "amount": 0,
+        "direction": -1,
+        "guest": "sarah",
+        "room": "309",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-20",
+        "staff": "Rebecca",
+        "staffRole": "staff",
+        "note": "Passport + Towel returned · MEWS 134970 (deposit #21229)",
+        "towelNo": "157",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21229,
+        "exchangesSeq": null,
+        "mewsRes": "134970",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "46baeb750625359e810dd867bacacd36f8667f5124eb70d75dae9de3b1f95011",
+        "hash": "d9d7caf62fe7073b417daf5ec96142657f8e504f42e7699d79d2eb8a2e204fab"
       }
     ],
     "audit": [
@@ -749691,6 +749722,40 @@
         },
         "prevHash": "0d3860cc38bf5f51b01b7f9887450cf6e9c1a7a297a2cabd3a3b97a3f870d418",
         "hash": "11c736c4d40ff66bc359a9fbd6938ef1141f1dbb5a0ee14b8e874b08374f7d40"
+      },
+      {
+        "seq": 12111,
+        "id": "aud_mxvc50i6_r_0yo1bo",
+        "ts": "2026-12-20T04:17:47.982Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 68000,
+          "entries": 21261
+        },
+        "prevHash": "11c736c4d40ff66bc359a9fbd6938ef1141f1dbb5a0ee14b8e874b08374f7d40",
+        "hash": "05d5c87701b9d072d70368c52a7851faabdeadb6c4f77c20f23a53e316738723"
+      },
+      {
+        "seq": 12112,
+        "id": "aud_mxvc70vu_t_z3gbai",
+        "ts": "2026-12-20T04:19:21.786Z",
+        "actor": "Rebecca",
+        "role": "staff",
+        "action": "passport.return",
+        "what": "Passport returned · sarah · MEWS 134970 (deposit #21229)",
+        "details": {
+          "seq": 21229,
+          "guest": "sarah",
+          "room": "309",
+          "mewsRes": "134970",
+          "itemName": "Towel"
+        },
+        "prevHash": "05d5c87701b9d072d70368c52a7851faabdeadb6c4f77c20f23a53e316738723",
+        "hash": "a1342494547a1314ba1e929a60d74fe739ebc06398b6dbf4878ccec63df65e4d"
       }
     ],
     "towels": [
