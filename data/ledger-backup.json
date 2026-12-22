@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "Kianne",
-    "exportedAt": "2026-12-22T18:54:54.892Z",
+    "writtenBy": "system",
+    "exportedAt": "2026-12-22T22:17:21.522Z",
     "version": 1,
-    "coh": 105000,
-    "entries": 21382,
-    "auditEvents": 12345,
+    "coh": 104000,
+    "entries": 21383,
+    "auditEvents": 12348,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-22T18:53:37.107Z",
-        "lastBackupSha": "4dfce601374c0897d1a00535e0c4a8bcbfff31ac"
+        "lastBackupAt": "2026-12-22T18:55:07.095Z",
+        "lastBackupSha": "7f00fcd9ba2b23ca95ea698fb6780ba6c841ef87"
       },
       "towelTracker": {
         "enabled": true,
@@ -547037,6 +547037,37 @@
         "reversesId": null,
         "prevHash": "cb853b87481b4857bc5dea849109f3c4a273d68610064ec0a99538c4da0197c3",
         "hash": "cbd1853bed19f0e73efd195a5317ae4694f4af3ae48c887f02e3a391fdfe5e89"
+      },
+      {
+        "seq": 21383,
+        "id": "txn_mxz5y1fb_3z_m0tx3i",
+        "ts": "2026-12-22T20:35:29.591Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "Philippe Alexandre",
+        "room": "402",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-23",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "429",
+        "towelNo": "63",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21249,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "cbd1853bed19f0e73efd195a5317ae4694f4af3ae48c887f02e3a391fdfe5e89",
+        "hash": "f53166ff362a564b8a1a9a67d60ff736075ea762f091608545fe009ccadaf6c8"
       }
     ],
     "audit": [
@@ -757525,6 +757556,53 @@
         },
         "prevHash": "70f652eaf78a0f7db8ad30b85afc285763c206fcf03dddcaab2eeb0b4e0e8519",
         "hash": "1f7b7d97f72e049a679c03b509fd9928ff1ed058102e2a6ce962315aef9ec6e3"
+      },
+      {
+        "seq": 12346,
+        "id": "aud_mxz2cyfr_3y_em28qs",
+        "ts": "2026-12-22T18:55:07.095Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 105000,
+          "entries": 21382
+        },
+        "prevHash": "1f7b7d97f72e049a679c03b509fd9928ff1ed058102e2a6ce962315aef9ec6e3",
+        "hash": "40e549c636bf3592278e0a28d3c03309b2caa945b0fd1065931ec22f354918c7"
+      },
+      {
+        "seq": 12347,
+        "id": "aud_mxz5y1fc_40_mhm0do",
+        "ts": "2026-12-22T20:35:29.592Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · Philippe Alexandre",
+        "details": {
+          "ref": 21383,
+          "id": "txn_mxz5y1fb_3z_m0tx3i",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "Philippe Alexandre",
+          "room": "402"
+        },
+        "prevHash": "40e549c636bf3592278e0a28d3c03309b2caa945b0fd1065931ec22f354918c7",
+        "hash": "240296df2d653a0d14a48b5f61b54a43b6cb09673b04ec312d5b7fde4cb4b25b"
+      },
+      {
+        "seq": 12348,
+        "id": "aud_mxz9kw4u_1_y7cfh2",
+        "ts": "2026-12-22T22:17:14.670Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "auth.logout",
+        "what": "Kianne signed out",
+        "details": {},
+        "prevHash": "240296df2d653a0d14a48b5f61b54a43b6cb09673b04ec312d5b7fde4cb4b25b",
+        "hash": "43043b8ef942291a6832b8b9f14150f45f068b6fc33a94d0ca7f94022c0a70c7"
       }
     ],
     "towels": [
