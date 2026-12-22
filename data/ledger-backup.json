@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-12-22T10:32:08.641Z",
+    "exportedAt": "2026-12-22T10:58:16.776Z",
     "version": 1,
     "coh": 69000,
-    "entries": 21362,
-    "auditEvents": 12300,
+    "entries": 21363,
+    "auditEvents": 12302,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-22T10:11:14.829Z",
-        "lastBackupSha": "63508a4c5cecd36e8f5efd92dbefa42b4db653e0"
+        "lastBackupAt": "2026-12-22T10:32:22.788Z",
+        "lastBackupSha": "e705d489228945d53f8118560fe64c9b9c9a807d"
       },
       "towelTracker": {
         "enabled": true,
@@ -546417,6 +546417,37 @@
         "reversesId": null,
         "prevHash": "b0660cf4ffa23ea9af7a18c3a75bc9d3aff768a3a7df2e5567cfcadb536da599",
         "hash": "f2e8dca8667ce4035a18e80cd8f9247a81dab46da8ae4936ef2973170e50924d"
+      },
+      {
+        "seq": 21363,
+        "id": "txn_mxylblg3_24_pyby51",
+        "ts": "2026-12-22T10:58:10.131Z",
+        "kind": "exchange",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 0,
+        "amount": 0,
+        "direction": 0,
+        "guest": "ANDREW",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-22",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "Towel exchange: #457 10 285 → #150 98 299 (deposit #21281)",
+        "towelNo": "150 98 299",
+        "oldTowelNo": "457 10 285",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": 21281,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "f2e8dca8667ce4035a18e80cd8f9247a81dab46da8ae4936ef2973170e50924d",
+        "hash": "7908c1cd11f5a08abffdd1e386e85803348f03521ab1517e7ce22566a05af33f"
       }
     ],
     "audit": [
@@ -756122,6 +756153,40 @@
         },
         "prevHash": "34d158e72ef65f5c60c2b12d88647486bbd1536cea6d44da8103c24838d13ba3",
         "hash": "59e5862d30d2177fba8b9d87d48aa7dbb9c49e47175ec0fc5c6ba942565f8e3e"
+      },
+      {
+        "seq": 12301,
+        "id": "aud_mxykefid_23_0vvs0a",
+        "ts": "2026-12-22T10:32:22.789Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 69000,
+          "entries": 21362
+        },
+        "prevHash": "59e5862d30d2177fba8b9d87d48aa7dbb9c49e47175ec0fc5c6ba942565f8e3e",
+        "hash": "00c5b89361348986e6d9d3a4d27a12978169b0e84ead7d6b9eb0c102fe5547cf"
+      },
+      {
+        "seq": 12302,
+        "id": "aud_mxylblg3_25_pu5cw9",
+        "ts": "2026-12-22T10:58:10.131Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "towel.exchange",
+        "what": "Towel exchange · ANDREW · #457 10 285 → #150 98 299 (deposit #21281)",
+        "details": {
+          "oldTowelNo": "457 10 285",
+          "newTowelNo": "150 98 299",
+          "exchangesSeq": 21281,
+          "guest": "ANDREW",
+          "room": "209"
+        },
+        "prevHash": "00c5b89361348986e6d9d3a4d27a12978169b0e84ead7d6b9eb0c102fe5547cf",
+        "hash": "9dbaf886a304419a4fd999787e095a32e118dbd79e162231a502e9354a5cfab5"
       }
     ],
     "towels": [
