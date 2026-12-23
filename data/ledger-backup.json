@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-12-23T03:25:25.566Z",
+    "exportedAt": "2026-12-23T03:27:38.843Z",
     "version": 1,
-    "coh": 98000,
-    "entries": 21388,
-    "auditEvents": 12358,
+    "coh": 96000,
+    "entries": 21389,
+    "auditEvents": 12360,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-23T03:19:34.154Z",
-        "lastBackupSha": "d4fe96c05d947c12c919e5c848116600bdb9d4fd"
+        "lastBackupAt": "2026-12-23T03:25:42.954Z",
+        "lastBackupSha": "79f29e7da2590ce9f1d7fdbcc5bcecf5a6c61c64"
       },
       "towelTracker": {
         "enabled": true,
@@ -547223,6 +547223,37 @@
         "reversesId": null,
         "prevHash": "a976b2c19677e5550c52825006aa75b474e82ac8faca634e3f4b393a892992c1",
         "hash": "34b1acdeca4d5ae01e039b3b362f84f3b8f691e7dceb928741c0d6420dda97b6"
+      },
+      {
+        "seq": 21389,
+        "id": "txn_mxzknx66_i_e93wgs",
+        "ts": "2026-12-23T03:27:31.758Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 2000,
+        "amount": 2000,
+        "direction": -1,
+        "guest": "Lea-Marie Rolke",
+        "room": "407",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-23",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "501 264",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21157,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "34b1acdeca4d5ae01e039b3b362f84f3b8f691e7dceb928741c0d6420dda97b6",
+        "hash": "9440793818eb0f7308e790f470a4f8ebace812bb131a839d58fb41141c41b739"
       }
     ],
     "audit": [
@@ -757931,6 +757962,41 @@
         },
         "prevHash": "9e528ccd4846116d99bf75e5bc76c50695ecea9be7e5ba5fcee3675e129fc559",
         "hash": "e6c33095443abf8b64f40caa563288928c810917c0501aa2f8e5ad720d51c0b7"
+      },
+      {
+        "seq": 12359,
+        "id": "aud_mxzkll7u_h_522710",
+        "ts": "2026-12-23T03:25:42.954Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 98000,
+          "entries": 21388
+        },
+        "prevHash": "e6c33095443abf8b64f40caa563288928c810917c0501aa2f8e5ad720d51c0b7",
+        "hash": "9ecbd356802631e8e087540403d8324535251f8fb351693e92cc8652bca01213"
+      },
+      {
+        "seq": 12360,
+        "id": "aud_mxzknx66_j_pqb2vu",
+        "ts": "2026-12-23T03:27:31.758Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱2,000.00 · Towel ×1 · Lea-Marie Rolke",
+        "details": {
+          "ref": 21389,
+          "id": "txn_mxzknx66_i_e93wgs",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "Lea-Marie Rolke",
+          "room": "407"
+        },
+        "prevHash": "9ecbd356802631e8e087540403d8324535251f8fb351693e92cc8652bca01213",
+        "hash": "96329e8da0ccf69e243c848b313a6383bd6944503f0ea8231ae7b5b9b346f5f5"
       }
     ],
     "towels": [
