@@ -2,12 +2,12 @@
   "meta": {
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
-    "writtenBy": "DARREN",
-    "exportedAt": "2026-12-28T09:14:19.969Z",
+    "writtenBy": "Kianne",
+    "exportedAt": "2026-12-28T09:15:29.231Z",
     "version": 1,
-    "coh": 78200,
-    "entries": 21609,
-    "auditEvents": 12807,
+    "coh": 83200,
+    "entries": 21610,
+    "auditEvents": 12811,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-28T09:13:49.205Z",
-        "lastBackupSha": "75e671b7eb1b1feab03c2e2494790a0ad3be639d"
+        "lastBackupAt": "2026-12-28T09:14:31.336Z",
+        "lastBackupSha": "af5ddfdb11bf15cfe90cda218218bf9af8520381"
       },
       "towelTracker": {
         "enabled": true,
@@ -554074,6 +554074,37 @@
         "reversesId": null,
         "prevHash": "06f15be5823b1d2f7fa9c79b2ed523add43fb1ded27e70c22a83032787e64c89",
         "hash": "efbd52bd3d674ffdf353907a73f4ab8cbfd78a2ee0a7d942933c083e0d2c71ff"
+      },
+      {
+        "seq": 21610,
+        "id": "txn_my72af8p_41_mqsr82",
+        "ts": "2026-12-28T09:15:18.313Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 5,
+        "unitAmount": 1000,
+        "amount": 5000,
+        "direction": 1,
+        "guest": "KAREN FOX",
+        "room": "204",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-28",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "282 308 269 253 191",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "efbd52bd3d674ffdf353907a73f4ab8cbfd78a2ee0a7d942933c083e0d2c71ff",
+        "hash": "ebb81b1787393afd1c21938aedc407d36aeb7c9de476e8a55466a522e79a4c4f"
       }
     ],
     "audit": [
@@ -772553,6 +772584,67 @@
         },
         "prevHash": "b0ae2363e1d6db2af5c08e0f83929a49765f95e81379ba277360eea074bdd363",
         "hash": "26d267c8d9e57891e9ea641952c3b67dc46dcecf2c5e72beeb3dd9e23a0a6fd4"
+      },
+      {
+        "seq": 12808,
+        "id": "aud_my729d5k_3y_mkyzxe",
+        "ts": "2026-12-28T09:14:28.952Z",
+        "actor": "DARREN",
+        "role": "manager",
+        "action": "auth.logout",
+        "what": "DARREN signed out",
+        "details": {},
+        "prevHash": "26d267c8d9e57891e9ea641952c3b67dc46dcecf2c5e72beeb3dd9e23a0a6fd4",
+        "hash": "1128af0c2e8fd7dc467c06e3b35adaa044da66a7293c7bb6fbf304cee8af6ab6"
+      },
+      {
+        "seq": 12809,
+        "id": "aud_my729ezs_3z_55gg83",
+        "ts": "2026-12-28T09:14:31.336Z",
+        "actor": "system",
+        "role": "system",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 78200,
+          "entries": 21609
+        },
+        "prevHash": "1128af0c2e8fd7dc467c06e3b35adaa044da66a7293c7bb6fbf304cee8af6ab6",
+        "hash": "7cbfb68f9ee13cf59a0f6c68d88a4d34b1a64960d74b4e3a0af82ec2fcac7b37"
+      },
+      {
+        "seq": 12810,
+        "id": "aud_my729jby_40_l57y65",
+        "ts": "2026-12-28T09:14:36.958Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "auth.login",
+        "what": "Kianne signed in as staff",
+        "details": {
+          "role": "staff"
+        },
+        "prevHash": "7cbfb68f9ee13cf59a0f6c68d88a4d34b1a64960d74b4e3a0af82ec2fcac7b37",
+        "hash": "5130a1d3407f2f7ed08e0505ddc6a75e8b9bc4f201e24a1b143fb69da72db370"
+      },
+      {
+        "seq": 12811,
+        "id": "aud_my72af8p_42_ff1okg",
+        "ts": "2026-12-28T09:15:18.313Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱5,000.00 · Towel ×5 · KAREN FOX",
+        "details": {
+          "ref": 21610,
+          "id": "txn_my72af8p_41_mqsr82",
+          "amount": 5000,
+          "item": "Towel",
+          "guest": "KAREN FOX",
+          "room": "204"
+        },
+        "prevHash": "5130a1d3407f2f7ed08e0505ddc6a75e8b9bc4f201e24a1b143fb69da72db370",
+        "hash": "dc24a1952b646e78eeb97c3ed95d11d06d187603a973e099535fa4beb20333e9"
       }
     ],
     "towels": [
