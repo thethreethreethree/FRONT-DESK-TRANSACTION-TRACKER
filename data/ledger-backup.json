@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2026-12-29T08:57:10.183Z",
+    "exportedAt": "2026-12-29T08:59:01.537Z",
     "version": 1,
-    "coh": 80200,
-    "entries": 21642,
-    "auditEvents": 12882,
+    "coh": 86200,
+    "entries": 21644,
+    "auditEvents": 12885,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-29T08:56:54.297Z",
-        "lastBackupSha": "458db8774b6b445bf636fa45bc56f801fa3c7f19"
+        "lastBackupAt": "2026-12-29T08:58:01.016Z",
+        "lastBackupSha": "a9cbfa8977ff9fc345a8860a9889667adab528b0"
       },
       "towelTracker": {
         "enabled": true,
@@ -555097,6 +555097,68 @@
         "reversesId": null,
         "prevHash": "60d56a512b7ee409b8a4e8077cf150d1f5cf9d8b389fa339c0b4552c6dc148bf",
         "hash": "14dc4c3279f137251752788cf51ab4f222a348b170a85851c29e930e2435c5f7"
+      },
+      {
+        "seq": 21643,
+        "id": "txn_my8h3xub_70_7twqst",
+        "ts": "2026-12-29T08:57:56.243Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 3,
+        "unitAmount": 1000,
+        "amount": 3000,
+        "direction": 1,
+        "guest": "Shey Patel",
+        "room": "308",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-29",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "413 458 438",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "14dc4c3279f137251752788cf51ab4f222a348b170a85851c29e930e2435c5f7",
+        "hash": "6cdde6dbdcdf46cf49e2cb5c9eafae23320d998f1dd8ab12bfb06b744235e4c3"
+      },
+      {
+        "seq": 21644,
+        "id": "txn_my8h51tv_73_a34y0s",
+        "ts": "2026-12-29T08:58:48.067Z",
+        "kind": "deposit",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 3,
+        "unitAmount": 1000,
+        "amount": 3000,
+        "direction": 1,
+        "guest": "jonah Ruben Leonard van de pas",
+        "room": "408",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-29",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "428 48 440",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "6cdde6dbdcdf46cf49e2cb5c9eafae23320d998f1dd8ab12bfb06b744235e4c3",
+        "hash": "ca6aa7942e3bfba7caecc810171d8bb9f6decc26d5719f7742e50f0048d3065f"
       }
     ],
     "audit": [
@@ -774861,6 +774923,60 @@
         },
         "prevHash": "ae99541c75ff809c80bbfc9d6d53d138da2bb7f46a0077ebb71cbfe9e2fafc66",
         "hash": "4eb2922c1dd787a9894ac2fcc43e09a4c08b357a2c8ecdf6992e05aa2033a92f"
+      },
+      {
+        "seq": 12883,
+        "id": "aud_my8h3xub_71_ajkh1w",
+        "ts": "2026-12-29T08:57:56.243Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱3,000.00 · Towel ×3 · Shey Patel",
+        "details": {
+          "ref": 21643,
+          "id": "txn_my8h3xub_70_7twqst",
+          "amount": 3000,
+          "item": "Towel",
+          "guest": "Shey Patel",
+          "room": "308"
+        },
+        "prevHash": "4eb2922c1dd787a9894ac2fcc43e09a4c08b357a2c8ecdf6992e05aa2033a92f",
+        "hash": "81d80d758a1f534292a52637684a91f5b2d9c90e5d9c150c00b9b82ad68b995b"
+      },
+      {
+        "seq": 12884,
+        "id": "aud_my8h41iw_72_gzfc53",
+        "ts": "2026-12-29T08:58:01.016Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 80200,
+          "entries": 21643
+        },
+        "prevHash": "81d80d758a1f534292a52637684a91f5b2d9c90e5d9c150c00b9b82ad68b995b",
+        "hash": "739b4d141f06a26ef564fd2e914bd369b248800c663fbe273d5ad95818098ac9"
+      },
+      {
+        "seq": 12885,
+        "id": "aud_my8h51tv_74_slab6r",
+        "ts": "2026-12-29T08:58:48.068Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "deposit.create",
+        "what": "Deposit ₱3,000.00 · Towel ×3 · jonah Ruben Leonard van de pas",
+        "details": {
+          "ref": 21644,
+          "id": "txn_my8h51tv_73_a34y0s",
+          "amount": 3000,
+          "item": "Towel",
+          "guest": "jonah Ruben Leonard van de pas",
+          "room": "408"
+        },
+        "prevHash": "739b4d141f06a26ef564fd2e914bd369b248800c663fbe273d5ad95818098ac9",
+        "hash": "6d9ab4c72e1978890f80de3a5db79185286b86f7da45762185d86aa6daf1f58e"
       }
     ],
     "towels": [
