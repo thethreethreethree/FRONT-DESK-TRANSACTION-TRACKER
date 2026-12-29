@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-12-28T22:18:52.420Z",
+    "exportedAt": "2026-12-29T00:40:14.592Z",
     "version": 1,
     "coh": 86200,
     "entries": 21618,
-    "auditEvents": 12834,
+    "auditEvents": 12836,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -16,7 +16,7 @@
       "ok": true,
       "brokenAtSeq": null
     },
-    "travelistaEntries": 314,
+    "travelistaEntries": 315,
     "travelistaIntegrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-28T22:17:58.299Z",
-        "lastBackupSha": "6786c2ae15918ba996b6c389c4b5991f6c0b851c"
+        "lastBackupAt": "2026-12-28T22:19:04.037Z",
+        "lastBackupSha": "0479bf006908d90132cdb63319a7f474ef288002"
       },
       "towelTracker": {
         "enabled": true,
@@ -773273,6 +773273,43 @@
         },
         "prevHash": "fb1c80ccbdb26eedc913c24d80cac98af2571da3f89fd8e374f374ffca1219f1",
         "hash": "fd5d5c2df010fc40494d3c17c0488b94b773743623400b87ce222c40589e6629"
+      },
+      {
+        "seq": 12835,
+        "id": "aud_my7uacn2_4y_kiwgk9",
+        "ts": "2026-12-28T22:19:04.190Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 86200,
+          "entries": 21618
+        },
+        "prevHash": "fd5d5c2df010fc40494d3c17c0488b94b773743623400b87ce222c40589e6629",
+        "hash": "76a0693c5a1b16129a11175d80fc8687c1c0e9ce6081680315d43852a10d37d2"
+      },
+      {
+        "seq": 12836,
+        "id": "aud_my7zbrt4_50_1mizr7",
+        "ts": "2026-12-29T00:40:08.584Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "tv.booking.create",
+        "what": "Travelista booking #315 · LIZZIE KOREMAN · PPS SHARING VAN ×1 pax · ₱750 (commission ₱100)",
+        "details": {
+          "ref": 315,
+          "id": "tv_my7zbrt3_4z_1hezfs",
+          "guest": "LIZZIE KOREMAN",
+          "destination": "PPS SHARING VAN",
+          "pax": 1,
+          "total": 750,
+          "commission": 100,
+          "bookedBy": "GINO"
+        },
+        "prevHash": "76a0693c5a1b16129a11175d80fc8687c1c0e9ce6081680315d43852a10d37d2",
+        "hash": "c03c60344b30b2bc7237d5c02011e63200a22635d271ef79bacc2bb44298e611"
       }
     ],
     "towels": [
@@ -795013,6 +795050,42 @@
           "reversesKind": null,
           "prevHash": "9bf1275c2750b3493edd4598562bd12fd888b13e095dab1290a87a29eabe20bb",
           "hash": "f3ca3ff34f2c4086500b68052b31158b8fd05cb137cff5ab4d343f9c56687508"
+        },
+        {
+          "seq": 315,
+          "id": "tv_my7zbrt3_4z_1hezfs",
+          "ts": "2026-12-29T00:40:08.583Z",
+          "kind": "booking",
+          "direction": 1,
+          "amount": 750,
+          "departureDate": "2026-12-29",
+          "guest": "LIZZIE KOREMAN",
+          "destination": "PPS SHARING VAN",
+          "destinationId": "dest_msrh2ktf_d_xyn4hg",
+          "pax": 1,
+          "fare": 750,
+          "fareBasis": "per_pax",
+          "total": 750,
+          "travelistaShare": 650,
+          "commission": 100,
+          "bookedBy": "GINO",
+          "remarks": "",
+          "payoutType": "",
+          "payee": "",
+          "method": "",
+          "amendsSeq": null,
+          "dTotal": 0,
+          "dShare": 0,
+          "dCommission": 0,
+          "dPax": 0,
+          "periodKey": "2026-12-B",
+          "staff": "GINO",
+          "staffRole": "staff",
+          "businessDate": "2026-12-29",
+          "reversesId": null,
+          "reversesKind": null,
+          "prevHash": "f3ca3ff34f2c4086500b68052b31158b8fd05cb137cff5ab4d343f9c56687508",
+          "hash": "5489a0c80afe36b11c8174c7163161ab826ba752e224e68de0ad329b67dae0d5"
         }
       ]
     }
