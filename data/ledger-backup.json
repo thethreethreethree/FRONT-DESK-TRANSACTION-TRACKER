@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-12-30T03:51:38.770Z",
+    "exportedAt": "2026-12-30T03:51:56.611Z",
     "version": 1,
-    "coh": 84200,
-    "entries": 21667,
-    "auditEvents": 12941,
+    "coh": 84000,
+    "entries": 21668,
+    "auditEvents": 12943,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-30T03:51:32.100Z",
-        "lastBackupSha": "63995fd87e2befebe5505cb54db92e9e96a10de6"
+        "lastBackupAt": "2026-12-30T03:51:49.955Z",
+        "lastBackupSha": "1693832d4cbd5b4b211f4fc78e5991726a1098cc"
       },
       "towelTracker": {
         "enabled": true,
@@ -555872,6 +555872,37 @@
         "reversesId": null,
         "prevHash": "d6807e11949ec5a9b5e01684baf367a411feb694dacbef43bc1ec2c96772a5b2",
         "hash": "bc9dad6086a65ee3beaaaaedb4000f052134d8b08345c4ca72c320e2d94c96b5"
+      },
+      {
+        "seq": 21668,
+        "id": "txn_my9llx8s_v_ih58iy",
+        "ts": "2026-12-30T03:51:39.916Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc8_3_0avyxn",
+        "itemName": "Padlock",
+        "qty": 1,
+        "unitAmount": 200,
+        "amount": 200,
+        "direction": -1,
+        "guest": "SAMMY",
+        "room": "402",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-30",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21516,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "bc9dad6086a65ee3beaaaaedb4000f052134d8b08345c4ca72c320e2d94c96b5",
+        "hash": "1641994682cf94842468579296cae54c2143d57987756421e220eee7c87c034a"
       }
     ],
     "audit": [
@@ -776646,6 +776677,41 @@
         },
         "prevHash": "9de71bfc66d987e13993d4b1fc43e8bd2bc1e34dd30c1a0618e5d87ecbeb3f74",
         "hash": "d364aa227738d693eeea650efef13406c7bde676c94351482d351044d09a14e0"
+      },
+      {
+        "seq": 12942,
+        "id": "aud_my9llx8s_w_h8o5mg",
+        "ts": "2026-12-30T03:51:39.916Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱200.00 · Padlock ×1 · SAMMY",
+        "details": {
+          "ref": 21668,
+          "id": "txn_my9llx8s_v_ih58iy",
+          "amount": 200,
+          "item": "Padlock",
+          "guest": "SAMMY",
+          "room": "402"
+        },
+        "prevHash": "d364aa227738d693eeea650efef13406c7bde676c94351482d351044d09a14e0",
+        "hash": "16a106894161b358e468c2800348a9ad4437ca3745c5a6a2052bdd2daba9c005"
+      },
+      {
+        "seq": 12943,
+        "id": "aud_my9lm4zn_x_mi4w21",
+        "ts": "2026-12-30T03:51:49.955Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 84200,
+          "entries": 21668
+        },
+        "prevHash": "16a106894161b358e468c2800348a9ad4437ca3745c5a6a2052bdd2daba9c005",
+        "hash": "663dd49f9f9a311b3a2ae096de3758367369a49517d993de169a867e38f658f3"
       }
     ],
     "towels": [
