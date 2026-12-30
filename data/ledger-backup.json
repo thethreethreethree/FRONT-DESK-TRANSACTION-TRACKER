@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2026-12-30T03:50:48.058Z",
+    "exportedAt": "2026-12-30T03:51:19.995Z",
     "version": 1,
-    "coh": 89200,
-    "entries": 21664,
-    "auditEvents": 12936,
+    "coh": 86200,
+    "entries": 21665,
+    "auditEvents": 12938,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-30T03:50:41.383Z",
-        "lastBackupSha": "c0769ba4bb566161e518d957886fa0d4a9859594"
+        "lastBackupAt": "2026-12-30T03:50:59.008Z",
+        "lastBackupSha": "74d6cdcd8a732122e089013d226651a45fb36509"
       },
       "towelTracker": {
         "enabled": true,
@@ -555779,6 +555779,37 @@
         "reversesId": null,
         "prevHash": "14b48084b94d8623587b644edabf25a7f467eff33b263bc413436c132c57937f",
         "hash": "fa3ea59ca0b3816cc7c30eedca4ea755f3226bccc0a048fa0c47ccf6b7e76ea4"
+      },
+      {
+        "seq": 21665,
+        "id": "txn_my9llcpv_o_ug5pzl",
+        "ts": "2026-12-30T03:51:13.315Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 3,
+        "unitAmount": 1000,
+        "amount": 3000,
+        "direction": -1,
+        "guest": "SHEHAN",
+        "room": "207",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-30",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "276 500 166",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": null,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "fa3ea59ca0b3816cc7c30eedca4ea755f3226bccc0a048fa0c47ccf6b7e76ea4",
+        "hash": "922f1097d0bca19faef85101ebd80328d7a0e4126cec9889b0189e6036f4c66e"
       }
     ],
     "audit": [
@@ -776464,6 +776495,41 @@
         },
         "prevHash": "d4a62362e9f05e456cf4955ccdb99d16a92e065013161e18a8563a3a7ce472af",
         "hash": "780dc989ee953a3ff141e49a3ea4e7b231d712138a8dca625bbb1dea6dfa31a3"
+      },
+      {
+        "seq": 12937,
+        "id": "aud_my9ll1og_n_pf6nrg",
+        "ts": "2026-12-30T03:50:59.008Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 89200,
+          "entries": 21664
+        },
+        "prevHash": "780dc989ee953a3ff141e49a3ea4e7b231d712138a8dca625bbb1dea6dfa31a3",
+        "hash": "0152b7529f52afafb577776b1f007da8f44eeabd955575d09ac1885754c1f6de"
+      },
+      {
+        "seq": 12938,
+        "id": "aud_my9llcpv_p_7o26tc",
+        "ts": "2026-12-30T03:51:13.315Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱3,000.00 · Towel ×3 · SHEHAN",
+        "details": {
+          "ref": 21665,
+          "id": "txn_my9llcpv_o_ug5pzl",
+          "amount": 3000,
+          "item": "Towel",
+          "guest": "SHEHAN",
+          "room": "207"
+        },
+        "prevHash": "0152b7529f52afafb577776b1f007da8f44eeabd955575d09ac1885754c1f6de",
+        "hash": "ebb7956b70cc2e48175a617c62ee49fb3df16e4a969205670c994c6b433d23ee"
       }
     ],
     "towels": [
