@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Chalyn",
-    "exportedAt": "2026-12-31T04:16:41.587Z",
+    "exportedAt": "2026-12-31T04:32:50.014Z",
     "version": 1,
     "coh": 107200,
-    "entries": 21701,
-    "auditEvents": 13027,
+    "entries": 21702,
+    "auditEvents": 13029,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2026-12-31T02:38:36.170Z",
-        "lastBackupSha": "ef3819a82690720dadca5e441303de60941ec7c3"
+        "lastBackupAt": "2026-12-31T04:16:52.682Z",
+        "lastBackupSha": "415cbce19c9fad2c8a110ae3e9dd46a7cc7e5f79"
       },
       "towelTracker": {
         "enabled": true,
@@ -556926,6 +556926,37 @@
         "reversesId": null,
         "prevHash": "6713d1c8eba08d091aecc815c3a59c5aba2b695f5557c19061570204c680c97c",
         "hash": "23b54868c3ed0445d58333c4bb1ca680c9343fd70e2cc4b063b1c2cf80e8677f"
+      },
+      {
+        "seq": 21702,
+        "id": "txn_myb2ik8g_2r_ffs7ad",
+        "ts": "2026-12-31T04:32:42.736Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 0,
+        "amount": 0,
+        "direction": -1,
+        "guest": "jack sywak",
+        "room": "309",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2026-12-31",
+        "staff": "Chalyn",
+        "staffRole": "staff",
+        "note": "Passport + Towel returned · MEWS 135212 (deposit #21690)",
+        "towelNo": "467",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21690,
+        "exchangesSeq": null,
+        "mewsRes": "135212",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "23b54868c3ed0445d58333c4bb1ca680c9343fd70e2cc4b063b1c2cf80e8677f",
+        "hash": "295669173ae3dd94a57ed768fc257431798259a2f8e072fe10edda7b5d5c214a"
       }
     ],
     "audit": [
@@ -779171,6 +779202,40 @@
         },
         "prevHash": "8bf23e97d9cb1f91046fd51025d41da74a0c1c357da479c06971c32b8e07c259",
         "hash": "fb0f68cc88fc1f27377a42f517b6fa0098b4bfbdb6fdf07ae68d4076db999951"
+      },
+      {
+        "seq": 13028,
+        "id": "aud_myb1y7cu_2q_65rvff",
+        "ts": "2026-12-31T04:16:52.926Z",
+        "actor": "Chalyn",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 107200,
+          "entries": 21701
+        },
+        "prevHash": "fb0f68cc88fc1f27377a42f517b6fa0098b4bfbdb6fdf07ae68d4076db999951",
+        "hash": "128af48520a5d89c0c0cc9d73e49b58d463b46358eebb6d847c16c4168e3adc1"
+      },
+      {
+        "seq": 13029,
+        "id": "aud_myb2ik8g_2s_14tgh2",
+        "ts": "2026-12-31T04:32:42.736Z",
+        "actor": "Chalyn",
+        "role": "staff",
+        "action": "passport.return",
+        "what": "Passport returned · jack sywak · MEWS 135212 (deposit #21690)",
+        "details": {
+          "seq": 21690,
+          "guest": "jack sywak",
+          "room": "309",
+          "mewsRes": "135212",
+          "itemName": "Towel"
+        },
+        "prevHash": "128af48520a5d89c0c0cc9d73e49b58d463b46358eebb6d847c16c4168e3adc1",
+        "hash": "4fa9284439fc59a4e7b9c7eb545f2bd984d430005f3a4123ee01bf843508b573"
       }
     ],
     "towels": [
