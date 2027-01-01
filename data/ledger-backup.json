@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2027-01-01T04:14:28.558Z",
+    "exportedAt": "2027-01-01T04:14:50.275Z",
     "version": 1,
-    "coh": 76700,
-    "entries": 21746,
-    "auditEvents": 13124,
+    "coh": 72700,
+    "entries": 21748,
+    "auditEvents": 13127,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2027-01-01T04:14:21.603Z",
-        "lastBackupSha": "b9108cc02860bf32573f01e40242ac2f70462e08"
+        "lastBackupAt": "2027-01-01T04:14:39.399Z",
+        "lastBackupSha": "3a96b8fe70aaa4afcdf2ade1311c49bb58dd667b"
       },
       "towelTracker": {
         "enabled": true,
@@ -558321,6 +558321,68 @@
         "reversesId": null,
         "prevHash": "364c9558cdd94fb680e6c4355a36cf24d5ed1a7339cecb526b61a207d0f86f57",
         "hash": "e9f119d087a8587e261e83c4873410de436db495e6839805040d7ec2d4b98a66"
+      },
+      {
+        "seq": 21747,
+        "id": "txn_mychb2a5_1z_xpoyw0",
+        "ts": "2027-01-01T04:14:33.293Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 2000,
+        "amount": 2000,
+        "direction": -1,
+        "guest": "Chelsea Ward",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2027-01-01",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "416 105",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21602,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "e9f119d087a8587e261e83c4873410de436db495e6839805040d7ec2d4b98a66",
+        "hash": "620906cf80287f76a17d6b6974b592846a302b60a03aac8aa33f2c0e17ec7cb4"
+      },
+      {
+        "seq": 21748,
+        "id": "txn_mychba9a_22_qv102o",
+        "ts": "2027-01-01T04:14:43.630Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 2000,
+        "amount": 2000,
+        "direction": -1,
+        "guest": "Violette Reed",
+        "room": "209",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2027-01-01",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "141, 501",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21601,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "620906cf80287f76a17d6b6974b592846a302b60a03aac8aa33f2c0e17ec7cb4",
+        "hash": "11014ce6cd183926e522b006723655cb627c50436391a9c12790619f12d519a0"
       }
     ],
     "audit": [
@@ -782233,6 +782295,60 @@
         },
         "prevHash": "92dcf3ca6c665139fc95ece8a295c020bb94ad0c2befef51486146ef1446436e",
         "hash": "d0b9730e7ceafb6ff8834ebaf2acc1c4c9c6f5c3e9b2d70fb323076222d82029"
+      },
+      {
+        "seq": 13125,
+        "id": "aud_mychb2a6_20_aswte4",
+        "ts": "2027-01-01T04:14:33.294Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱2,000.00 · Towel ×1 · Chelsea Ward",
+        "details": {
+          "ref": 21747,
+          "id": "txn_mychb2a5_1z_xpoyw0",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "Chelsea Ward",
+          "room": "209"
+        },
+        "prevHash": "d0b9730e7ceafb6ff8834ebaf2acc1c4c9c6f5c3e9b2d70fb323076222d82029",
+        "hash": "01c2a454c4b61b3f5fcbb86e12f73df626e96d0f197a44e7bfde138dc4d2906f"
+      },
+      {
+        "seq": 13126,
+        "id": "aud_mychb6zr_21_dfbqtd",
+        "ts": "2027-01-01T04:14:39.399Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 76700,
+          "entries": 21747
+        },
+        "prevHash": "01c2a454c4b61b3f5fcbb86e12f73df626e96d0f197a44e7bfde138dc4d2906f",
+        "hash": "9ba25022f441d826f0b7c835f92697b34b3e9893c2a5179501abc9daa68f8c66"
+      },
+      {
+        "seq": 13127,
+        "id": "aud_mychba9a_23_qv41oj",
+        "ts": "2027-01-01T04:14:43.630Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱2,000.00 · Towel ×1 · Violette Reed",
+        "details": {
+          "ref": 21748,
+          "id": "txn_mychba9a_22_qv102o",
+          "amount": 2000,
+          "item": "Towel",
+          "guest": "Violette Reed",
+          "room": "209"
+        },
+        "prevHash": "9ba25022f441d826f0b7c835f92697b34b3e9893c2a5179501abc9daa68f8c66",
+        "hash": "f3654e149eac0b2c7e3d360e64dba288d7489d5ce8557e440de3bc8f01f4ce23"
       }
     ],
     "towels": [
