@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Marie",
-    "exportedAt": "2027-01-01T14:06:13.310Z",
+    "exportedAt": "2027-01-01T21:26:51.842Z",
     "version": 1,
-    "coh": 88700,
-    "entries": 21763,
-    "auditEvents": 13173,
+    "coh": 87700,
+    "entries": 21764,
+    "auditEvents": 13175,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2027-01-01T14:06:05.930Z",
-        "lastBackupSha": "fcf154c1923e24fbf1f5b27736dbbb328aef217d"
+        "lastBackupAt": "2027-01-01T14:06:32.225Z",
+        "lastBackupSha": "63c19224a38cf6cc1dc15c36d120a2fffd641a21"
       },
       "towelTracker": {
         "enabled": true,
@@ -558848,6 +558848,37 @@
         "reversesId": null,
         "prevHash": "e36356d1b7c4feb15ca7ec3f3e82e8a3b3b5b656c575773328b8bf48dc275e35",
         "hash": "d387b62fa3d4ee31623fa5e4ea24564d6b66bae4920721891011f991ab4bc70b"
+      },
+      {
+        "seq": 21764,
+        "id": "txn_mydi6h9b_3z_ru5r5a",
+        "ts": "2027-01-01T21:26:45.215Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "Ben Segal",
+        "room": "208",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2027-01-02",
+        "staff": "Marie",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "422",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21680,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "d387b62fa3d4ee31623fa5e4ea24564d6b66bae4920721891011f991ab4bc70b",
+        "hash": "3819f5186d1b5b7eee962d53751e445d981f09ad3f21ca5de8bffe5449b61502"
       }
     ],
     "audit": [
@@ -783601,6 +783632,41 @@
         },
         "prevHash": "4cf2764408bbfcff5e869983aae0db97a71f52d1876fa43999107e158d1a1933",
         "hash": "ca55058ea13c27cd50c47dee07e8059087cd7dcc47d11c94e1ce4dd310346191"
+      },
+      {
+        "seq": 13174,
+        "id": "aud_myd2gd1o_3y_9rfemb",
+        "ts": "2027-01-01T14:06:32.460Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 88700,
+          "entries": 21763
+        },
+        "prevHash": "ca55058ea13c27cd50c47dee07e8059087cd7dcc47d11c94e1ce4dd310346191",
+        "hash": "8b701629bd02964637384d6e8698cb34e5ae41070dd2e4c03381ce1f6cb42833"
+      },
+      {
+        "seq": 13175,
+        "id": "aud_mydi6h9c_40_w9lqjf",
+        "ts": "2027-01-01T21:26:45.216Z",
+        "actor": "Marie",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · Ben Segal",
+        "details": {
+          "ref": 21764,
+          "id": "txn_mydi6h9b_3z_ru5r5a",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "Ben Segal",
+          "room": "208"
+        },
+        "prevHash": "8b701629bd02964637384d6e8698cb34e5ae41070dd2e4c03381ce1f6cb42833",
+        "hash": "f3e8d74eed3ea0af7d1c82b0214cf3d894a14f52f5310330852945778f3d5c5d"
       }
     ],
     "towels": [
