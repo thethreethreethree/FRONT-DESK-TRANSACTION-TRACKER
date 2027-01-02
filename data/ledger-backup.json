@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "GINO",
-    "exportedAt": "2027-01-02T03:56:11.306Z",
+    "exportedAt": "2027-01-02T03:56:29.463Z",
     "version": 1,
-    "coh": 68200,
-    "entries": 21782,
-    "auditEvents": 13213,
+    "coh": 65200,
+    "entries": 21783,
+    "auditEvents": 13215,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2027-01-02T03:56:04.633Z",
-        "lastBackupSha": "609042adf167827fe7163526e00aed57f602d93c"
+        "lastBackupAt": "2027-01-02T03:56:22.785Z",
+        "lastBackupSha": "2ac59c50b15e81a6b26a8424b8fdcbc26a12845d"
       },
       "towelTracker": {
         "enabled": true,
@@ -559437,6 +559437,37 @@
         "reversesId": null,
         "prevHash": "b190456621a6cabd1b15d9ceb335137019357a562f7e80db38d249863b11155d",
         "hash": "93259a1df0b6c0d19d32e4cccaeafc11e637cae1b7b599a6f71f9210ce5ff3de"
+      },
+      {
+        "seq": 21783,
+        "id": "txn_mydw3cv6_5m_y3gn0b",
+        "ts": "2027-01-02T03:56:14.178Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 3000,
+        "amount": 3000,
+        "direction": -1,
+        "guest": "jonah Ruben Leonard van de pas",
+        "room": "408",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2027-01-02",
+        "staff": "GINO",
+        "staffRole": "staff",
+        "note": "",
+        "towelNo": "428, 440, 90",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21644,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "93259a1df0b6c0d19d32e4cccaeafc11e637cae1b7b599a6f71f9210ce5ff3de",
+        "hash": "42d5960613e70bcedf8d1dea132de6ab8b1f73ca937db1987a5abbea7618d1fc"
       }
     ],
     "audit": [
@@ -784886,6 +784917,41 @@
         },
         "prevHash": "a493e16af884aa66f77855c778d92c57fdea1d23a1c4c9cf26eb72bb0593a19a",
         "hash": "6ca8c834c543cafb4e8cef80f195c01ebff6ec45d41330f1eacf9bc09aa4744a"
+      },
+      {
+        "seq": 13214,
+        "id": "aud_mydw3cv6_5n_h5gmdf",
+        "ts": "2027-01-02T03:56:14.178Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱3,000.00 · Towel ×1 · jonah Ruben Leonard van de pas",
+        "details": {
+          "ref": 21783,
+          "id": "txn_mydw3cv6_5m_y3gn0b",
+          "amount": 3000,
+          "item": "Towel",
+          "guest": "jonah Ruben Leonard van de pas",
+          "room": "408"
+        },
+        "prevHash": "6ca8c834c543cafb4e8cef80f195c01ebff6ec45d41330f1eacf9bc09aa4744a",
+        "hash": "bc2b6ea90d0ff8ab542730892814524b7b8e5b928b08beaca6fa420f021c39b1"
+      },
+      {
+        "seq": 13215,
+        "id": "aud_mydw3ji9_5o_m46ape",
+        "ts": "2027-01-02T03:56:22.785Z",
+        "actor": "GINO",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 68200,
+          "entries": 21783
+        },
+        "prevHash": "bc2b6ea90d0ff8ab542730892814524b7b8e5b928b08beaca6fa420f021c39b1",
+        "hash": "1fd4bfff79bbfca8504aa93872b7a4f67b25a17223b96857407022ea12bb2c9d"
       }
     ],
     "towels": [
