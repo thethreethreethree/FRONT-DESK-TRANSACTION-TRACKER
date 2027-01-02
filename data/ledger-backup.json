@@ -3,11 +3,11 @@
     "app": "Frendz Front Desk Transaction Tracker",
     "build": "2026-08-19-merge-sync",
     "writtenBy": "Kianne",
-    "exportedAt": "2027-01-02T12:25:58.638Z",
+    "exportedAt": "2027-01-02T12:42:17.242Z",
     "version": 1,
-    "coh": 98200,
-    "entries": 21809,
-    "auditEvents": 13269,
+    "coh": 97200,
+    "entries": 21810,
+    "auditEvents": 13271,
     "integrity": {
       "ok": true,
       "brokenAtSeq": null
@@ -41,8 +41,8 @@
         "path": "data/ledger-backup.json",
         "autoSync": true,
         "enabled": true,
-        "lastBackupAt": "2027-01-02T11:59:36.474Z",
-        "lastBackupSha": "698dbe4f061b4ac315fc2281253b965eafcc0b7e"
+        "lastBackupAt": "2027-01-02T12:27:06.306Z",
+        "lastBackupSha": "a3570435744f4174ada1d32cc62f3771aa2f19b1"
       },
       "towelTracker": {
         "enabled": true,
@@ -560274,6 +560274,37 @@
         "reversesId": null,
         "prevHash": "cf6eef2f5702ffa1c1dfdf7437cdfb4713b7fd5c9cf3d5e9e11b05bbbee59cbf",
         "hash": "aff587f3f088cadab0a7eee1337f43e0149d9fb083db67a082eeb6868a5da034"
+      },
+      {
+        "seq": 21810,
+        "id": "txn_myeevpsz_7y_wk5775",
+        "ts": "2027-01-02T12:42:10.403Z",
+        "kind": "refund",
+        "itemTypeId": "item_mpxxdbc3_2_s3d7ag",
+        "itemName": "Towel",
+        "qty": 1,
+        "unitAmount": 1000,
+        "amount": 1000,
+        "direction": -1,
+        "guest": "LUCA",
+        "room": "408",
+        "pax": null,
+        "shiftId": "shift_mpy3b19n_5_j6nxol",
+        "shiftLabel": "PM",
+        "businessDate": "2027-01-02",
+        "staff": "Kianne",
+        "staffRole": "staff",
+        "note": "290",
+        "towelNo": "168",
+        "oldTowelNo": "",
+        "towelLost": false,
+        "refundsSeq": 21759,
+        "exchangesSeq": null,
+        "mewsRes": "",
+        "privateRoom": false,
+        "reversesId": null,
+        "prevHash": "aff587f3f088cadab0a7eee1337f43e0149d9fb083db67a082eeb6868a5da034",
+        "hash": "2b969be7eaa24d7476e446f83e4ac43d46e94cad81a3a6f44873b2d55099a017"
       }
     ],
     "audit": [
@@ -786690,6 +786721,41 @@
         },
         "prevHash": "bc244513ddf4456d7ed61b18156f652c93c14b0e60132afcfd54a43472156b89",
         "hash": "cd49765b7b47056f0370ca853b3a869f843a6843d4ab47e28095c9d8e39404d9"
+      },
+      {
+        "seq": 13270,
+        "id": "aud_myeeccex_7x_z2go8w",
+        "ts": "2027-01-02T12:27:06.585Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "backup.github",
+        "what": "Backup committed to thethreethreethree/FRONT-DESK-TRANSACTION-TRACKER@main (auto-sync)",
+        "details": {
+          "reason": "auto-sync",
+          "coh": 98200,
+          "entries": 21809
+        },
+        "prevHash": "cd49765b7b47056f0370ca853b3a869f843a6843d4ab47e28095c9d8e39404d9",
+        "hash": "e0999e1ff10dbfe982e311743efe17b3d0676a1e9f854b1b4ea9cac19cc0bd27"
+      },
+      {
+        "seq": 13271,
+        "id": "aud_myeevpsz_7z_ej0qav",
+        "ts": "2027-01-02T12:42:10.403Z",
+        "actor": "Kianne",
+        "role": "staff",
+        "action": "refund.create",
+        "what": "Refund ₱1,000.00 · Towel ×1 · LUCA",
+        "details": {
+          "ref": 21810,
+          "id": "txn_myeevpsz_7y_wk5775",
+          "amount": 1000,
+          "item": "Towel",
+          "guest": "LUCA",
+          "room": "408"
+        },
+        "prevHash": "e0999e1ff10dbfe982e311743efe17b3d0676a1e9f854b1b4ea9cac19cc0bd27",
+        "hash": "ec96a4228e90c79b09a3619fe86f62c0efc98f9718c333c355c039c7295bbaff"
       }
     ],
     "towels": [
